@@ -55,12 +55,13 @@
 
 ### Timeline
 
-All five cities follow the same four milestones in parallel. Each city advances when its own data are ready. One member leads each milestone across cities, with help and review from the team.
+All five cities follow the same five milestones in parallel. Work on each city advances as its data are ready. One member leads each milestone across cities, with help and review from the team.
 
-1. **Data ready (Oct. 7–18), led by Zhihan Cen:** Archive and validate each city's GTFS files. Download ACS tables and tract boundaries. Resolve IDs and record data quality issues.
-2. **Networks and geography ready (Oct. 12–Nov. 1), led by Shiting Feng:** Build both graphs for each city, check sample routes, and join tract points to nearby stops. Record tracts without a qualifying stop.
-3. **Reachability ready (Oct. 26–Nov. 15), led by Xu Zhang:** Calculate each city's 45-minute reachability at the selected times. Compare static paths and baseline reachability across tract groups.
-4. **Vulnerability and synthesis ready (Nov. 2–Dec. 6), led by Zixiang Wang:** Run each city's stop-removal tests. Compare reachability losses across tract groups, check sensitivity, and prepare figures. All members review and write the report.
+1. **Data ready (Oct. 7–18), led by Zhihan Cen:** Archive and validate each city's GTFS files. Combine platforms where appropriate. Handle IDs consistently across ZIP files and standardize GTFS times, including those after midnight. Prepare the ACS socioeconomic data and Census tract boundaries. Document dates, counts, and data issues. **Deliverable: cleaned and consistently formatted GTFS data for each city, along with prepared ACS data and tract boundaries, ready for network construction and geographic mapping.**
+2. **Networks and geography ready (Oct. 19–Nov. 1), led by Shiting Feng:** Build a directed stop graph and a route-transfer graph for each city, check sample routes, and compute structural measures. Link Census tract representative points to nearby transit stops and identify tracts without qualifying stops. Provide centrality rankings and network graphs that can be reused for vulnerability analysis. **Deliverable: both network graphs for each city, a table of structural measures, tract-to-stop mappings, and centrality rankings for subsequent analyses.**
+3. **Reachability ready (Nov. 2–15), led by Xu Zhang:** Calculate each city's 45-minute reachability at the selected times and compare with static paths. Analyze baseline reachability across socioeconomic groups using the ACS data. Develop reusable time-dependent routing functions for the subsequent vulnerability simulations. **Deliverable: 45-minute reachability results for each city at the selected departure times, with static-path baseline results, socioeconomic accessibility comparisons, and reusable routing functions.**
+4. **Vulnerability and synthesis ready (Nov. 16–Dec. 6), led by Zixiang Wang:** Run each city's stop-removal tests and sensitivity checks using the network graphs, centrality rankings, and routing functions developed in earlier milestones. Analyze accessibility losses across socioeconomic groups to address RQ4. Prepare comparative figures. **Deliverable: vulnerability and sensitivity results for each city, socioeconomic comparisons of disruption impacts, and comparative figures summarizing the final analyses.**
+5. **Final report (Dec. 7-9), all members:** Each member completes the final report section corresponding to the milestone they led. All members then review and revise the complete report together. **Deliverable: completed final report ready for submission.**
 
 Midpoint reviews are assigned **Oct. 28** and due **Nov. 18**. The final report is due **Dec. 9**.
 
