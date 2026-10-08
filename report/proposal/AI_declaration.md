@@ -1,7 +1,5 @@
 # AI Declaration
 
-AI helped develop and revise the proposal's scope, research questions, dataset plan, methods, evaluation, timeline, and wording. It also checked public dataset documentation and helped troubleshoot Git. The questions and answers below are short paraphrases of support exchanges, not a full chat transcript. Agency data ZIP files have not yet been checked directly.
-
 User: Is this project an estimation system or an exploratory analysis?
 AI: It is a question-driven comparison supported by a repeatable process. It calculates measures from published schedules and reports the results. It does not predict actual delays or ridership.
 
