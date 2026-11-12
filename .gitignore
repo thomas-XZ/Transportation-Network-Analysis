@@ -16,3 +16,6 @@ data/processed/normalized_gtfs/trips.csv
 
 # Temporary files
 *.tmp
+
+# VS Code local history
+.history/

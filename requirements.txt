@@ -1,0 +1,16 @@
+# Python dependencies for SI 608 Final Project
+# Initial dependency list for Milestones 1 and 2
+# Versions are not pinned; verify against notebook imports.
+
+jupyterlab
+ipykernel
+numpy
+pandas
+networkx
+matplotlib
+geopandas
+shapely
+pyproj
+fiona
+scipy
+scikit-learn
