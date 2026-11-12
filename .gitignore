@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Raw data
+data/raw/
+
+# Large processed files shared separately
+data/processed/schedules/
+data/processed/census_tracts_2024.gpkg
+data/processed/normalized_gtfs/trips.csv
+
+# Temporary files
+*.tmp
