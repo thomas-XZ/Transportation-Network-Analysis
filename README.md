@@ -2,6 +2,43 @@
 
 Transportation Network Analysis project for SI608, 2026 FA, UMSI.
 
+## Milestone 3: Time-Dependent Reachability
+
+Milestone 3 adds 45-minute scheduled reachability for all **4,603 city tracts** at
+weekday 08:00, weekday 12:00, and Sunday 00:00. It includes initial walking,
+waiting, riding, walking transfers, static-path comparisons, household-weighted
+socioeconomic comparisons, and walking-radius sensitivity checks.
+
+- [Results, methods, limitations, and Milestone 4 handoff](report/milestone3/milestone3_report.md)
+- [Executed analysis notebook](notebooks/08_time_dependent_reachability.ipynb)
+- [Configuration](config/milestone3.json)
+- [Results and figures](outputs/milestone3/)
+- [Reusable routing code](src/transit_access/routing.py)
+
+Run from the repository root, using the project's virtual environment:
+
+```bash
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+# The archive has already been downloaded locally. On another machine, pass
+# --schedules-zip /path/to/schedules.zip after downloading from the Drive link.
+python scripts/prepare_milestone3.py
+python scripts/run_milestone3.py
+python scripts/build_milestone3_report.py
+python -m pytest -q tests
+```
+
+`requirements-milestone3.lock.txt` records the exact Python 3.14 environment used
+for the saved run. Pyogrio provides the GeoPandas/GDAL engine on Python 3.14.
+The `.venv/` directory, extracted data, and schedule archive under
+`data/processed/schedules/` are ignored by Git. Generated Milestone 3 tables and
+figures are available for version control; no commit is required to run them.
+
+The schedule files are inputs. The completed reachability results are in
+`outputs/milestone3/tract_reachability.csv`. Read the report's transfer,
+zero-duration, destination-count, and external-validation limitations before
+interpreting results or reusing the router for disruption experiments.
+
 ## Milestones 1 & 2: Data Preparation, Network Construction, and Geographic Mapping
 
 This branch contains the completed work for Milestones 1 and 2 of the SI608 Final Project.
