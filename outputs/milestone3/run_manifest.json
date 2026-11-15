@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-11-15T20:57:10.426344+00:00",
+  "config": {
+    "cities": [
+      "boston",
+      "chicago",
+      "los_angeles",
+      "nyc",
+      "seattle"
+    ],
+    "budget_seconds": 2700,
+    "access_radius_m": 800,
+    "transfer_radius_m": 50,
+    "walking_speed_mps": 1.4,
+    "sensitivity_access_radius_m": 400,
+    "sensitivity_transfer_radius_m": 100,
+    "scenarios": [
+      {
+        "name": "weekday_0800",
+        "date": "20261117",
+        "departure_seconds": 28800
+      },
+      {
+        "name": "weekday_1200",
+        "date": "20261117",
+        "departure_seconds": 43200
+      },
+      {
+        "name": "sunday_0000",
+        "date": "20261122",
+        "departure_seconds": 0
+      }
+    ]
+  },
+  "cities": [
+    "boston",
+    "chicago",
+    "los_angeles",
+    "nyc",
+    "seattle"
+  ],
+  "python": "3.14.4",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "networkx": "3.7",
+    "numba": "0.68.1",
+    "scipy": "1.18.1",
+    "geopandas": "1.2.0",
+    "pyogrio": "0.13.0",
+    "matplotlib": "3.11.2"
+  },
+  "input_sha256": {
+    "config/milestone3.json": "5151f22d9f6a5ff3d445d770c6a259bd8fd0c0a8a45281e32ed6e5a06be1ad4d",
+    "requirements.txt": "d6a58215b93ab58f45ff5bd6ef24d2c497e492c2a910f91aa11dd9e9b9d0f0cd",
+    "scripts/run_milestone3.py": "5a87f539e42317d86be50589082cbff2b6e6b75ccef4c2ea54cc311fe359d511",
+    "src/transit_access/routing.py": "5af594eed770079c6403b207c6eea7f3e3d130961a2307cb88ddb7e6a432d996",
+    "data/processed/census_tracts_2024.gpkg": "69be2e14814bf4eccf689543664f276875f1f87624a800726d974928e8a122c9",
+    "data/processed/normalized_gtfs/stops.csv": "110bdeaf25d7dbdc463bfc659aa0b2631b38a4af5eea46c8ecff18b9b725d88c",
+    "data/processed/acs_2024_tracts.csv": "13b2c3f8a98d505c7d04a7356148c1298b8f4e06b24966a6e92ae0924db37bed",
+    "data/processed/census_tract_accessibility_coverage.csv": "0599a5767aba30fb8b649a4c6df7ce19c0a69ab42fa9ac4540119ee0360d16f5",
+    "data/processed/census_tract_stop_800m.csv": "23b8e8dd4c0a651182d97e205d361c9136c3c3bac55103183e3f5e298a67a097",
+    "data/processed/networks/boston_20261117_transfer_augmented.graphml": "abc41733ac6c4dd0c4cfdd6307f78465e49052e8142c90162c5218803ae49f6a",
+    "data/processed/networks/boston_20261122_transfer_augmented.graphml": "03a09596c62c6e1bcded20cdfb7d9d556e3eb142ba653704d83d2c6d89745723",
+    "data/processed/networks/chicago_20261117_transfer_augmented.graphml": "cb18d09b96e90d45165f8df328da9b60e6f674f54e97708c9c8bef5080460be1",
+    "data/processed/networks/chicago_20261122_transfer_augmented.graphml": "c6e853e0155d0fde67e25c9539595cf1efb64c242b8147a5d8bd0a46142aa2e6",
+    "data/processed/networks/los_angeles_20261117_transfer_augmented.graphml": "6975b04d606829ca2c3dd9c34138f0afff4578c035259f0f2222bba1b8c28b83",
+    "data/processed/networks/los_angeles_20261122_transfer_augmented.graphml": "fcdd33da2811b65ff3fcebca0bbb4af1bb83b665fb4608cd9b28da8a2b0f9d71",
+    "data/processed/networks/nyc_20261117_transfer_augmented.graphml": "382d94f07dba44a968d45531eea1ad95c0bf0e8f1da6e7c1a0352bcddb50b331",
+    "data/processed/networks/nyc_20261122_transfer_augmented.graphml": "00d66eaca2799632c2f4059f9974a30e490b9a69256160c7c03c1ec4f8b1b8d3",
+    "data/processed/networks/seattle_20261117_transfer_augmented.graphml": "cd4e4b54c358f943fdc617bad61650b72ccade594d6275b1dae23ad72a18fdd8",
+    "data/processed/networks/seattle_20261122_transfer_augmented.graphml": "b2bdce454032e27a3d4cae7280f2a6a84c2201acf55a32652497470a8e0243dc"
+  },
+  "schedule_inventory": "schedule_inventory.csv",
+  "runtime_seconds": 72.59128901699978,
+  "validation": {
+    "static_bound_all_tracts": true,
+    "access_radius_monotonicity": true,
+    "transfer_radius_monotonicity": true,
+    "journey_predecessors_checked": 126715,
+    "independent_reference_origins": 45,
+    "midnight_reconstructed_from_raw_service_days": true,
+    "human_or_external_journey_validation": false
+  }
+}

@@ -1,0 +1,16 @@
+city,scenario,tracts,destinations,horizon_connections,zero_duration_connections,transfer_directed_edges,zero_stop_tracts,supplied_zero_stop_tracts,origin_pairs_added,origin_pairs_removed,saturday_midnight_connections
+boston,weekday_0800,207,7289,20358,3653,6142,2,2,0,0,0
+boston,weekday_1200,207,7289,14086,2703,6142,2,2,0,0,0
+boston,sunday_0000,207,7289,8708,2468,4824,6,6,0,0,8708
+chicago,weekday_0800,783,10937,56119,0,13414,6,6,0,0,0
+chicago,weekday_1200,783,10937,42161,0,13414,6,6,0,0,0
+chicago,sunday_0000,783,10937,14270,0,11558,8,8,0,0,8136
+los_angeles,weekday_0800,1108,11999,41007,3501,10932,99,99,0,0,0
+los_angeles,weekday_1200,1108,11999,37738,2948,10932,99,99,0,0,0
+los_angeles,sunday_0000,1108,11999,7580,1594,10558,105,105,0,0,7580
+nyc,weekday_0800,2327,15418,95219,29,19522,30,30,0,0,0
+nyc,weekday_1200,2327,15418,63793,11,19522,30,30,0,0,0
+nyc,sunday_0000,2327,15418,29421,8,16786,34,34,196,0,26790
+seattle,weekday_0800,178,6390,20707,0,3502,5,5,0,0,0
+seattle,weekday_1200,178,6390,17991,0,3502,5,5,0,0,0
+seattle,sunday_0000,178,6390,5025,0,3066,8,8,18,0,5025
