@@ -1,0 +1,7 @@
+feed,sample_size,route_matches,timetable_matches
+boston/MBTA_GTFS,10,10,10
+chicago/google_transit,10,10,10
+los_angeles/gtfs_bus,10,10,10
+los_angeles/gtfs_rail,10,10,10
+nyc/gtfs_subway-2,10,10,10
+seattle/google_transit,10,10,10

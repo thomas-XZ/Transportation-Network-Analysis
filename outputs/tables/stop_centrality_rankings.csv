@@ -1,0 +1,401 @@
+city,date,metric,rank,stop_node,value,stop_name
+boston,20261117,in_degree,1,boston/MBTA_GTFS:Boat-Logan,9.0,Logan Airport Ferry Terminal
+boston,20261117,in_degree,2,boston/MBTA_GTFS:13,8.0,Andrew
+boston,20261117,in_degree,3,boston/MBTA_GTFS:NEC-2287,8.0,South Station
+boston,20261117,in_degree,4,boston/MBTA_GTFS:64000,7.0,Nubian
+boston,20261117,in_degree,5,boston/MBTA_GTFS:14748,6.0,Lynn
+boston,20261117,in_degree,6,boston/MBTA_GTFS:WML-0035-02,6.0,Boston Landing
+boston,20261117,in_degree,7,boston/MBTA_GTFS:WML-0214-01,6.0,Framingham
+boston,20261117,in_degree,8,boston/MBTA_GTFS:11257,5.0,Malcolm X Blvd @ King St
+boston,20261117,in_degree,9,boston/MBTA_GTFS:11531,5.0,Jackson Square
+boston,20261117,in_degree,10,boston/MBTA_GTFS:38671,5.0,Braintree
+boston,20261117,out_degree,1,boston/MBTA_GTFS:13,10.0,Andrew
+boston,20261117,out_degree,2,boston/MBTA_GTFS:Boat-Logan,9.0,Logan Airport Ferry Terminal
+boston,20261117,out_degree,3,boston/MBTA_GTFS:NEC-2287,7.0,South Station
+boston,20261117,out_degree,4,boston/MBTA_GTFS:17861,6.0,Ruggles
+boston,20261117,out_degree,5,boston/MBTA_GTFS:178,6.0,Saint James Ave @ Dartmouth St
+boston,20261117,out_degree,6,boston/MBTA_GTFS:NEC-2265-01,6.0,Ruggles
+boston,20261117,out_degree,7,boston/MBTA_GTFS:WML-0035-01,6.0,Boston Landing
+boston,20261117,out_degree,8,boston/MBTA_GTFS:64000,5.0,Nubian
+boston,20261117,out_degree,9,boston/MBTA_GTFS:11531,5.0,Jackson Square
+boston,20261117,out_degree,10,boston/MBTA_GTFS:117,5.0,Congress St @ Haymarket Sta
+boston,20261117,pagerank,1,boston/MBTA_GTFS:14748,0.0009574569036992275,Lynn
+boston,20261117,pagerank,2,boston/MBTA_GTFS:64000,0.0008212883058412442,Nubian
+boston,20261117,pagerank,3,boston/MBTA_GTFS:NEC-2287,0.0007330221033252392,South Station
+boston,20261117,pagerank,4,boston/MBTA_GTFS:13,0.0006733218185231054,Andrew
+boston,20261117,pagerank,5,boston/MBTA_GTFS:BNT-0000,0.0006350392541216857,North Station
+boston,20261117,pagerank,6,boston/MBTA_GTFS:334,0.0006170540639097836,Ashmont
+boston,20261117,pagerank,7,boston/MBTA_GTFS:38671,0.0006076913774724689,Braintree
+boston,20261117,pagerank,8,boston/MBTA_GTFS:3125,0.0005710830392666113,North Quincy
+boston,20261117,pagerank,9,boston/MBTA_GTFS:32549,0.0005362508569455017,Eliot St @ Bennett St
+boston,20261117,pagerank,10,boston/MBTA_GTFS:883321,0.0005291376391845501,Elm St @ Main St
+boston,20261117,betweenness,1,boston/MBTA_GTFS:117,0.2832682071227027,Congress St @ Haymarket Sta
+boston,20261117,betweenness,2,boston/MBTA_GTFS:83091,0.19356150385114015,Surface Rd @ Hanover St
+boston,20261117,betweenness,3,boston/MBTA_GTFS:8279,0.1390256510819311,Tremont St @ Boylston Station
+boston,20261117,betweenness,4,boston/MBTA_GTFS:49704,0.1386236559139785,Tremont St @ Beacon St
+boston,20261117,betweenness,5,boston/MBTA_GTFS:10000,0.13851178220086935,Tremont St opp Temple Pl
+boston,20261117,betweenness,6,boston/MBTA_GTFS:178,0.1350664936984772,Saint James Ave @ Dartmouth St
+boston,20261117,betweenness,7,boston/MBTA_GTFS:173,0.12408101121024936,Saint James Ave @ Berkeley St
+boston,20261117,betweenness,8,boston/MBTA_GTFS:191,0.11461937771676962,Congress St @ North St
+boston,20261117,betweenness,9,boston/MBTA_GTFS:64000,0.11417021276595747,Nubian
+boston,20261117,betweenness,10,boston/MBTA_GTFS:11891,0.10831121024937085,Pearl St @ Congress St
+boston,20261122,in_degree,1,boston/MBTA_GTFS:11257,5.0,Malcolm X Blvd @ King St
+boston,20261122,in_degree,2,boston/MBTA_GTFS:64000,5.0,Nubian
+boston,20261122,in_degree,3,boston/MBTA_GTFS:38671,5.0,Braintree
+boston,20261122,in_degree,4,boston/MBTA_GTFS:14748,5.0,Lynn
+boston,20261122,in_degree,5,boston/MBTA_GTFS:NEC-2287,5.0,South Station
+boston,20261122,in_degree,6,boston/MBTA_GTFS:13,4.0,Andrew
+boston,20261122,in_degree,7,boston/MBTA_GTFS:11531,4.0,Jackson Square
+boston,20261122,in_degree,8,boston/MBTA_GTFS:15431,4.0,Centre St @ Jackson St
+boston,20261122,in_degree,9,boston/MBTA_GTFS:1721,4.0,Blue Hills Pkwy @ River St
+boston,20261122,in_degree,10,boston/MBTA_GTFS:29001,4.0,Sullivan Square
+boston,20261122,out_degree,1,boston/MBTA_GTFS:64000,5.0,Nubian
+boston,20261122,out_degree,2,boston/MBTA_GTFS:13,4.0,Andrew
+boston,20261122,out_degree,3,boston/MBTA_GTFS:11531,4.0,Jackson Square
+boston,20261122,out_degree,4,boston/MBTA_GTFS:178,4.0,Saint James Ave @ Dartmouth St
+boston,20261122,out_degree,5,boston/MBTA_GTFS:38671,4.0,Braintree
+boston,20261122,out_degree,6,boston/MBTA_GTFS:14748,4.0,Lynn
+boston,20261122,out_degree,7,boston/MBTA_GTFS:185,4.0,Mattapan
+boston,20261122,out_degree,8,boston/MBTA_GTFS:5742,4.0,Meridian St @ Havre St
+boston,20261122,out_degree,9,boston/MBTA_GTFS:70202,4.0,Government Center
+boston,20261122,out_degree,10,boston/MBTA_GTFS:BNT-0000,4.0,North Station
+boston,20261122,pagerank,1,boston/MBTA_GTFS:64000,0.001015554744837946,Nubian
+boston,20261122,pagerank,2,boston/MBTA_GTFS:14748,0.0008693642623254425,Lynn
+boston,20261122,pagerank,3,boston/MBTA_GTFS:38671,0.000805386940444219,Braintree
+boston,20261122,pagerank,4,boston/MBTA_GTFS:334,0.0007063216114704264,Ashmont
+boston,20261122,pagerank,5,boston/MBTA_GTFS:64,0.0006920729488630402,Nubian
+boston,20261122,pagerank,6,boston/MBTA_GTFS:NEC-2287,0.0006582992223417011,South Station
+boston,20261122,pagerank,7,boston/MBTA_GTFS:1721,0.0006382650641462924,Blue Hills Pkwy @ River St
+boston,20261122,pagerank,8,boston/MBTA_GTFS:3422,0.0006296872175437497,Hancock St @ Walter J Hannon Pkwy
+boston,20261122,pagerank,9,boston/MBTA_GTFS:5605,0.0006111829843875879,Washington Ave @ Broadway
+boston,20261122,pagerank,10,boston/MBTA_GTFS:875,0.0006034284975670512,Forest Hills
+boston,20261122,betweenness,1,boston/MBTA_GTFS:1,0.16786300649008945,Washington St opp Ruggles St
+boston,20261122,betweenness,2,boston/MBTA_GTFS:1059,0.14674533707536688,River St @ Green St
+boston,20261122,betweenness,3,boston/MBTA_GTFS:64000,0.14316540957726717,Nubian
+boston,20261122,betweenness,4,boston/MBTA_GTFS:2444,0.14230670057884584,Western Ave @ Green St
+boston,20261122,betweenness,5,boston/MBTA_GTFS:334,0.11842834590422734,Ashmont
+boston,20261122,betweenness,6,boston/MBTA_GTFS:4717,0.11823118751096301,Beach St @ Shirley Ave - Bell Circle
+boston,20261122,betweenness,7,boston/MBTA_GTFS:24717,0.11759621119101914,VFW Pkwy @ Wonderland Market Place
+boston,20261122,betweenness,8,boston/MBTA_GTFS:15799,0.11746640940185933,Wonderland
+boston,20261122,betweenness,9,boston/MBTA_GTFS:24716,0.11641220838449397,VFW Pkwy opp Wonderland Market Place
+boston,20261122,betweenness,10,boston/MBTA_GTFS:4733,0.11628240659533416,Beach St @ Upham St - Bell Circle
+chicago,20261117,in_degree,1,chicago/google_transit:2816,7.0,95th Street & Michigan
+chicago,20261117,in_degree,2,chicago/google_transit:14483,5.0,1100 S Columbus (Pedestrian Underpass)
+chicago,20261117,in_degree,3,chicago/google_transit:1097,5.0,Michigan & Delaware
+chicago,20261117,in_degree,4,chicago/google_transit:14461,5.0,Jackson & Chicago River
+chicago,20261117,in_degree,5,chicago/google_transit:17038,5.0,Jefferson Park Transit Center South Drop Off
+chicago,20261117,in_degree,6,chicago/google_transit:1656,4.0,Stony Island & 57th Street
+chicago,20261117,in_degree,7,chicago/google_transit:14222,4.0,Wacker (Upper) & Columbus
+chicago,20261117,in_degree,8,chicago/google_transit:450,4.0,Madison & Wabash
+chicago,20261117,in_degree,9,chicago/google_transit:18661,4.0,Jefferson & Harrison
+chicago,20261117,in_degree,10,chicago/google_transit:15160,4.0,95th Street & Wentworth
+chicago,20261117,out_degree,1,chicago/google_transit:17509,7.0,35th/Archer Orange Line Station
+chicago,20261117,out_degree,2,chicago/google_transit:17038,6.0,Jefferson Park Transit Center South Drop Off
+chicago,20261117,out_degree,3,chicago/google_transit:2982,6.0,95th Street & Michigan
+chicago,20261117,out_degree,4,chicago/google_transit:1108,5.0,Adams & S. Wacker
+chicago,20261117,out_degree,5,chicago/google_transit:3954,5.0,Wacker (Upper) & Columbus
+chicago,20261117,out_degree,6,chicago/google_transit:1128,5.0,Michigan & Delaware/Walton
+chicago,20261117,out_degree,7,chicago/google_transit:17538,5.0,Kedzie Orange Line Station
+chicago,20261117,out_degree,8,chicago/google_transit:4872,5.0,1100 S Columbus (Pedestrian Underpass)
+chicago,20261117,out_degree,9,chicago/google_transit:10635,4.0,Cicero & 55th Street
+chicago,20261117,out_degree,10,chicago/google_transit:17508,4.0,Pulaski Orange Line Station
+chicago,20261117,pagerank,1,chicago/google_transit:17509,0.00046804648784918787,35th/Archer Orange Line Station
+chicago,20261117,pagerank,2,chicago/google_transit:17038,0.0004471269641968493,Jefferson Park Transit Center South Drop Off
+chicago,20261117,pagerank,3,chicago/google_transit:14461,0.0003555589483951601,Jackson & Chicago River
+chicago,20261117,pagerank,4,chicago/google_transit:17538,0.00033012028529796184,Kedzie Orange Line Station
+chicago,20261117,pagerank,5,chicago/google_transit:2816,0.0003263866692930641,95th Street & Michigan
+chicago,20261117,pagerank,6,chicago/google_transit:10389,0.0003131150663385913,6201 S Cicero
+chicago,20261117,pagerank,7,chicago/google_transit:17508,0.0003094349090118127,Pulaski Orange Line Station
+chicago,20261117,pagerank,8,chicago/google_transit:18661,0.0002818793617884479,Jefferson & Harrison
+chicago,20261117,pagerank,9,chicago/google_transit:14225,0.00028138838533766465,Wacker & State
+chicago,20261117,pagerank,10,chicago/google_transit:3725,0.00027613885872494477,Milwaukee & Higgins
+chicago,20261117,betweenness,1,chicago/google_transit:443,0.12626226701834348,Washington & Canal
+chicago,20261117,betweenness,2,chicago/google_transit:73,0.11687555944642214,Michigan & Van Buren/Ida B. Wells
+chicago,20261117,betweenness,3,chicago/google_transit:1586,0.11584025672097858,Michigan & Harrison
+chicago,20261117,betweenness,4,chicago/google_transit:18122,0.11541482885400395,Washington & Clark/Dearborn
+chicago,20261117,betweenness,5,chicago/google_transit:14488,0.11364332459402882,Michigan & Superior
+chicago,20261117,betweenness,6,chicago/google_transit:1100,0.11355461049123021,Michigan & Erie
+chicago,20261117,betweenness,7,chicago/google_transit:18396,0.11319915578636654,Michigan & Monroe
+chicago,20261117,betweenness,8,chicago/google_transit:1097,0.10731886267097533,Michigan & Delaware
+chicago,20261117,betweenness,9,chicago/google_transit:1098,0.10730468670609515,Michigan & Pearson
+chicago,20261117,betweenness,10,chicago/google_transit:4870,0.10654229338736382,Balbo & Michigan
+chicago,20261122,in_degree,1,chicago/google_transit:2816,7.0,95th Street & Michigan
+chicago,20261122,in_degree,2,chicago/google_transit:17038,5.0,Jefferson Park Transit Center South Drop Off
+chicago,20261122,in_degree,3,chicago/google_transit:450,4.0,Madison & Wabash
+chicago,20261122,in_degree,4,chicago/google_transit:3725,4.0,Milwaukee & Higgins
+chicago,20261122,in_degree,5,chicago/google_transit:2435,3.0,69th Red Line Station
+chicago,20261122,in_degree,6,chicago/google_transit:1757,3.0,Devon & Sheridan
+chicago,20261122,in_degree,7,chicago/google_transit:10389,3.0,6201 S Cicero
+chicago,20261122,in_degree,8,chicago/google_transit:10565,3.0,Museum of Science & Industry
+chicago,20261122,in_degree,9,chicago/google_transit:14483,3.0,1100 S Columbus (Pedestrian Underpass)
+chicago,20261122,in_degree,10,chicago/google_transit:1656,3.0,Stony Island & 57th Street
+chicago,20261122,out_degree,1,chicago/google_transit:17509,7.0,35th/Archer Orange Line Station
+chicago,20261122,out_degree,2,chicago/google_transit:17038,6.0,Jefferson Park Transit Center South Drop Off
+chicago,20261122,out_degree,3,chicago/google_transit:17538,5.0,Kedzie Orange Line Station
+chicago,20261122,out_degree,4,chicago/google_transit:2982,5.0,95th Street & Michigan
+chicago,20261122,out_degree,5,chicago/google_transit:17508,4.0,Pulaski Orange Line Station
+chicago,20261122,out_degree,6,chicago/google_transit:448,4.0,Washington & State
+chicago,20261122,out_degree,7,chicago/google_transit:10635,3.0,Cicero & 55th Street
+chicago,20261122,out_degree,8,chicago/google_transit:4601,3.0,Cicero & 61st Street
+chicago,20261122,out_degree,9,chicago/google_transit:10392,3.0,Cicero & 53rd Street
+chicago,20261122,out_degree,10,chicago/google_transit:1041,3.0,Sheridan & Berwyn
+chicago,20261122,pagerank,1,chicago/google_transit:17509,0.0005359462295868471,35th/Archer Orange Line Station
+chicago,20261122,pagerank,2,chicago/google_transit:17038,0.0004962516476202854,Jefferson Park Transit Center South Drop Off
+chicago,20261122,pagerank,3,chicago/google_transit:2816,0.00041377495659445935,95th Street & Michigan
+chicago,20261122,pagerank,4,chicago/google_transit:17538,0.0003799119511152842,Kedzie Orange Line Station
+chicago,20261122,pagerank,5,chicago/google_transit:17508,0.00035350073266187884,Pulaski Orange Line Station
+chicago,20261122,pagerank,6,chicago/google_transit:449,0.0003093543214256215,Washington & Wabash
+chicago,20261122,pagerank,7,chicago/google_transit:3725,0.00030812861909130943,Milwaukee & Higgins
+chicago,20261122,pagerank,8,chicago/google_transit:18122,0.000306666941802741,Washington & Clark/Dearborn
+chicago,20261122,pagerank,9,chicago/google_transit:14225,0.00029327200948608907,Wacker & State
+chicago,20261122,pagerank,10,chicago/google_transit:2980,0.0002898206068279956,95th Street & Forest
+chicago,20261122,betweenness,1,chicago/google_transit:18122,0.20969903957041472,Washington & Clark/Dearborn
+chicago,20261122,betweenness,2,chicago/google_transit:10565,0.15674900968945252,Museum of Science & Industry
+chicago,20261122,betweenness,3,chicago/google_transit:14225,0.1557611201619101,Wacker & State
+chicago,20261122,betweenness,4,chicago/google_transit:14485,0.15067568051369112,Michigan & Ida B Wells Drive
+chicago,20261122,betweenness,5,chicago/google_transit:76,0.15057797757220895,Michigan & Jackson
+chicago,20261122,betweenness,6,chicago/google_transit:15241,0.15048027463072677,Michigan & Monroe
+chicago,20261122,betweenness,7,chicago/google_transit:1119,0.145033394973526,Michigan & Randolph
+chicago,20261122,betweenness,8,chicago/google_transit:1120,0.14493569203204382,Michigan & South Water
+chicago,20261122,betweenness,9,chicago/google_transit:1122,0.144384467280632,Michigan & Hubbard (Tribune Bldg.)
+chicago,20261122,betweenness,10,chicago/google_transit:14483,0.13807936342953497,1100 S Columbus (Pedestrian Underpass)
+los_angeles,20261117,in_degree,1,los_angeles/gtfs_rail:80701,8.0,Aviation / Century Station
+los_angeles,20261117,in_degree,2,los_angeles/gtfs_rail:80208,7.0,Vermont / Beverly Station
+los_angeles,20261117,in_degree,3,los_angeles/gtfs_rail:80216,7.0,Wilshire / Western Station
+los_angeles,20261117,in_degree,4,los_angeles/gtfs_bus:30007,6.0,Willowbrook - Rosa Parks Station - West
+los_angeles,20261117,in_degree,5,los_angeles/gtfs_bus:5775,6.0,Western / Wilshire
+los_angeles,20261117,in_degree,6,los_angeles/gtfs_rail:80126,6.0,Expo / Vermont Station
+los_angeles,20261117,in_degree,7,los_angeles/gtfs_rail:80203,6.0,Hollywood / Highland Station
+los_angeles,20261117,in_degree,8,los_angeles/gtfs_rail:80308,6.0,Vermont / Athens Station
+los_angeles,20261117,in_degree,9,los_angeles/gtfs_bus:7092,5.0,Sunset / Vermont
+los_angeles,20261117,in_degree,10,los_angeles/gtfs_bus:30005,5.0,Harbor Gateway Transit Center
+los_angeles,20261117,out_degree,1,los_angeles/gtfs_rail:80701,8.0,Aviation / Century Station
+los_angeles,20261117,out_degree,2,los_angeles/gtfs_rail:80208,7.0,Vermont / Beverly Station
+los_angeles,20261117,out_degree,3,los_angeles/gtfs_rail:80216,7.0,Wilshire / Western Station
+los_angeles,20261117,out_degree,4,los_angeles/gtfs_bus:7092,6.0,Sunset / Vermont
+los_angeles,20261117,out_degree,5,los_angeles/gtfs_bus:30016,6.0,Norwalk Station
+los_angeles,20261117,out_degree,6,los_angeles/gtfs_bus:6535,6.0,Terminal 28 - East Lot
+los_angeles,20261117,out_degree,7,los_angeles/gtfs_rail:80126,6.0,Expo / Vermont Station
+los_angeles,20261117,out_degree,8,los_angeles/gtfs_rail:80203,6.0,Hollywood / Highland Station
+los_angeles,20261117,out_degree,9,los_angeles/gtfs_rail:80308,6.0,Vermont / Athens Station
+los_angeles,20261117,out_degree,10,los_angeles/gtfs_bus:30005,5.0,Harbor Gateway Transit Center
+los_angeles,20261117,pagerank,1,los_angeles/gtfs_bus:30016,0.00048686378906550324,Norwalk Station
+los_angeles,20261117,pagerank,2,los_angeles/gtfs_bus:30014,0.00040113068301090557,Artesia Station
+los_angeles,20261117,pagerank,3,los_angeles/gtfs_bus:30005,0.0003647619921510289,Harbor Gateway Transit Center
+los_angeles,20261117,pagerank,4,los_angeles/gtfs_bus:30007,0.00036313688641091636,Willowbrook - Rosa Parks Station - West
+los_angeles,20261117,pagerank,5,los_angeles/gtfs_bus:708,0.00036078287075528594,Cal State La Transit Center
+los_angeles,20261117,pagerank,6,los_angeles/gtfs_bus:11812,0.00034564288819586425,1st / Magnolia
+los_angeles,20261117,pagerank,7,los_angeles/gtfs_bus:7092,0.00034067537450203493,Sunset / Vermont
+los_angeles,20261117,pagerank,8,los_angeles/gtfs_bus:30015,0.0003349190235965846,Sylmar Station
+los_angeles,20261117,pagerank,9,los_angeles/gtfs_bus:30009,0.0003277190218997673,MLK Transit Center
+los_angeles,20261117,pagerank,10,los_angeles/gtfs_rail:80126,0.0003264857295133358,Expo / Vermont Station
+los_angeles,20261117,betweenness,1,los_angeles/gtfs_rail:80209,0.38064402101302885,Wilshire / Vermont Station
+los_angeles,20261117,betweenness,2,los_angeles/gtfs_rail:80208,0.368749103793247,Vermont / Beverly Station
+los_angeles,20261117,betweenness,3,los_angeles/gtfs_rail:80211,0.3645347006196527,7th Street / Metro Center Station - Metro B & D Lines
+los_angeles,20261117,betweenness,4,los_angeles/gtfs_rail:80210,0.3486191495388035,Westlake / MacArthur Park Station
+los_angeles,20261117,betweenness,5,los_angeles/gtfs_rail:80203,0.3456755499976842,Hollywood / Highland Station
+los_angeles,20261117,betweenness,6,los_angeles/gtfs_rail:80206,0.33409871242647393,Vermont / Sunset Station
+los_angeles,20261117,betweenness,7,los_angeles/gtfs_rail:80201,0.3309229447454958,North Hollywood Station
+los_angeles,20261117,betweenness,8,los_angeles/gtfs_rail:80207,0.33077927377147887,Vermont / Santa Monica Station
+los_angeles,20261117,betweenness,9,los_angeles/gtfs_rail:80204,0.3296158028808299,Hollywood / Vine Station
+los_angeles,20261117,betweenness,10,los_angeles/gtfs_rail:80205,0.3272851790097726,Hollywood / Western Station
+los_angeles,20261122,in_degree,1,los_angeles/gtfs_rail:80701,8.0,Aviation / Century Station
+los_angeles,20261122,in_degree,2,los_angeles/gtfs_bus:15694,7.0,5th / Hill
+los_angeles,20261122,in_degree,3,los_angeles/gtfs_rail:80208,7.0,Vermont / Beverly Station
+los_angeles,20261122,in_degree,4,los_angeles/gtfs_rail:80216,7.0,Wilshire / Western Station
+los_angeles,20261122,in_degree,5,los_angeles/gtfs_bus:30007,6.0,Willowbrook - Rosa Parks Station - West
+los_angeles,20261122,in_degree,6,los_angeles/gtfs_bus:5775,6.0,Western / Wilshire
+los_angeles,20261122,in_degree,7,los_angeles/gtfs_rail:80126,6.0,Expo / Vermont Station
+los_angeles,20261122,in_degree,8,los_angeles/gtfs_rail:80203,6.0,Hollywood / Highland Station
+los_angeles,20261122,in_degree,9,los_angeles/gtfs_rail:80308,6.0,Vermont / Athens Station
+los_angeles,20261122,in_degree,10,los_angeles/gtfs_bus:7092,5.0,Sunset / Vermont
+los_angeles,20261122,out_degree,1,los_angeles/gtfs_rail:80701,8.0,Aviation / Century Station
+los_angeles,20261122,out_degree,2,los_angeles/gtfs_rail:80208,7.0,Vermont / Beverly Station
+los_angeles,20261122,out_degree,3,los_angeles/gtfs_rail:80216,7.0,Wilshire / Western Station
+los_angeles,20261122,out_degree,4,los_angeles/gtfs_bus:7092,6.0,Sunset / Vermont
+los_angeles,20261122,out_degree,5,los_angeles/gtfs_bus:6535,6.0,Terminal 28 - East Lot
+los_angeles,20261122,out_degree,6,los_angeles/gtfs_rail:80126,6.0,Expo / Vermont Station
+los_angeles,20261122,out_degree,7,los_angeles/gtfs_rail:80203,6.0,Hollywood / Highland Station
+los_angeles,20261122,out_degree,8,los_angeles/gtfs_rail:80308,6.0,Vermont / Athens Station
+los_angeles,20261122,out_degree,9,los_angeles/gtfs_bus:30005,5.0,Harbor Gateway Transit Center
+los_angeles,20261122,out_degree,10,los_angeles/gtfs_bus:2456,5.0,Hill / 7th
+los_angeles,20261122,pagerank,1,los_angeles/gtfs_bus:5138,0.0003848291723655555,6th / Hill
+los_angeles,20261122,pagerank,2,los_angeles/gtfs_bus:30005,0.0003767365735692461,Harbor Gateway Transit Center
+los_angeles,20261122,pagerank,3,los_angeles/gtfs_bus:708,0.0003712283607347278,Cal State La Transit Center
+los_angeles,20261122,pagerank,4,los_angeles/gtfs_bus:30007,0.000360738519748896,Willowbrook - Rosa Parks Station - West
+los_angeles,20261122,pagerank,5,los_angeles/gtfs_bus:11812,0.00035565128391368083,1st / Magnolia
+los_angeles,20261122,pagerank,6,los_angeles/gtfs_bus:7092,0.0003505381626186131,Sunset / Vermont
+los_angeles,20261122,pagerank,7,los_angeles/gtfs_bus:30016,0.00034597080546964917,Norwalk Station
+los_angeles,20261122,pagerank,8,los_angeles/gtfs_bus:30009,0.0003372083534077948,MLK Transit Center
+los_angeles,20261122,pagerank,9,los_angeles/gtfs_rail:80208,0.00033012307953127776,Vermont / Beverly Station
+los_angeles,20261122,pagerank,10,los_angeles/gtfs_bus:30002,0.00033007314363746516,Universal / Studio City Station
+los_angeles,20261122,betweenness,1,los_angeles/gtfs_rail:80209,0.40145001940716224,Wilshire / Vermont Station
+los_angeles,20261122,betweenness,2,los_angeles/gtfs_rail:80211,0.3918191844906131,7th Street / Metro Center Station - Metro B & D Lines
+los_angeles,20261122,betweenness,3,los_angeles/gtfs_rail:80208,0.37763556209270494,Vermont / Beverly Station
+los_angeles,20261122,betweenness,4,los_angeles/gtfs_rail:80210,0.37577234172948465,Westlake / MacArthur Park Station
+los_angeles,20261122,betweenness,5,los_angeles/gtfs_rail:80203,0.3526433018052066,Hollywood / Highland Station
+los_angeles,20261122,betweenness,6,los_angeles/gtfs_rail:80201,0.34414434570625047,North Hollywood Station
+los_angeles,20261122,betweenness,7,los_angeles/gtfs_rail:80206,0.34003455019645484,Vermont / Sunset Station
+los_angeles,20261122,betweenness,8,los_angeles/gtfs_rail:80202,0.33723120399310874,Universal / Studio City Station
+los_angeles,20261122,betweenness,9,los_angeles/gtfs_rail:80207,0.3364968696587743,Vermont / Santa Monica Station
+los_angeles,20261122,betweenness,10,los_angeles/gtfs_rail:80204,0.33580417696608167,Hollywood / Vine Station
+nyc,20261117,in_degree,1,nyc/gtfs_si:200176,10.0,BAY ST/NICK LAPORTE PL
+nyc,20261117,in_degree,2,nyc/gtfs_subway-2:701N,9.0,Flushing-Main St
+nyc,20261117,in_degree,3,nyc/gtfs_subway-2:G06N,9.0,Sutphin Blvd-Archer Av-JFK Airport
+nyc,20261117,in_degree,4,nyc/gtfs_busco:450451,9.0,2 AV/E 121 ST
+nyc,20261117,in_degree,5,nyc/gtfs_busco:550031,9.0,SUTPHIN BLVD/ARCHER AV
+nyc,20261117,in_degree,6,nyc/gtfs_b:450372,9.0,hugh carey tunnel-non-public
+nyc,20261117,in_degree,7,nyc/gtfs_m:450367,9.0,BATTERY PL/WASHINGTON ST
+nyc,20261117,in_degree,8,nyc/gtfs_subway-2:221S,8.0,3 Av-149 St
+nyc,20261117,in_degree,9,nyc/gtfs_subway-2:701S,8.0,Flushing-Main St
+nyc,20261117,in_degree,10,nyc/gtfs_subway-2:D17N,8.0,34 St-Herald Sq
+nyc,20261117,out_degree,1,nyc/gtfs_busco:550031,10.0,SUTPHIN BLVD/ARCHER AV
+nyc,20261117,out_degree,2,nyc/gtfs_subway-2:701S,9.0,Flushing-Main St
+nyc,20261117,out_degree,3,nyc/gtfs_subway-2:G06S,9.0,Sutphin Blvd-Archer Av-JFK Airport
+nyc,20261117,out_degree,4,nyc/gtfs_subway-2:G14S,9.0,Jackson Hts-Roosevelt Av
+nyc,20261117,out_degree,5,nyc/gtfs_b:450372,9.0,hugh carey tunnel-non-public
+nyc,20261117,out_degree,6,nyc/gtfs_m:450367,9.0,BATTERY PL/WASHINGTON ST
+nyc,20261117,out_degree,7,nyc/gtfs_si:402227,9.0,E 57 ST/MADISON AV
+nyc,20261117,out_degree,8,nyc/gtfs_subway-2:221N,8.0,3 Av-149 St
+nyc,20261117,out_degree,9,nyc/gtfs_subway-2:701N,8.0,Flushing-Main St
+nyc,20261117,out_degree,10,nyc/gtfs_subway-2:D17S,8.0,34 St-Herald Sq
+nyc,20261117,pagerank,1,nyc/gtfs_subway-2:S31N,0.00039259871741218995,St George
+nyc,20261117,pagerank,2,nyc/gtfs_subway-2:D43S,0.00034876852620998125,Coney Island-Stillwell Av
+nyc,20261117,pagerank,3,nyc/gtfs_bx:403652,0.00032864337445409934,W 181 ST/AMSTERDAM AV
+nyc,20261117,pagerank,4,nyc/gtfs_subway-2:S31S,0.00032104676992150347,St George
+nyc,20261117,pagerank,5,nyc/gtfs_si:805006,0.0003031252203070397,SAINT GEORGE FERRY/RAMP D
+nyc,20261117,pagerank,6,nyc/gtfs_si:203650,0.0002852079086949739,BAY ST/BOROUGH PL
+nyc,20261117,pagerank,7,nyc/gtfs_subway-2:221S,0.0002698474278178932,3 Av-149 St
+nyc,20261117,pagerank,8,nyc/gtfs_si:905046,0.0002669743360687673,ELTINGVILLE/TRANSIT CENTER
+nyc,20261117,pagerank,9,nyc/gtfs_busco:307840,0.00026223660966681833,FLATBUSH AV / NOSTRAND AV
+nyc,20261117,pagerank,10,nyc/gtfs_q:505347,0.00026185217422544085,HILLSIDE AV/CHELSEA ST
+nyc,20261117,betweenness,1,nyc/gtfs_busco:551691,0.05758430837269301,QUEENS BLVD/ HOOVER AV
+nyc,20261117,betweenness,2,nyc/gtfs_busco:401840,0.05061813318318424,E 34 ST/3 AV
+nyc,20261117,betweenness,3,nyc/gtfs_busco:302219,0.050362934609106326,CORTELYOU RD / WESTMINSTER RD
+nyc,20261117,betweenness,4,nyc/gtfs_busco:306239,0.05030319822835183,CORTELYOU RD / E 18 ST
+nyc,20261117,betweenness,5,nyc/gtfs_busco:402135,0.047415448524041774,E 23 ST / 2 AV
+nyc,20261117,betweenness,6,nyc/gtfs_subway-2:D21S,0.04651984193751078,Broadway-Lafayette St
+nyc,20261117,betweenness,7,nyc/gtfs_busco:450451,0.04392710211416032,2 AV/E 121 ST
+nyc,20261117,betweenness,8,nyc/gtfs_busco:350076,0.04299763007239568,CORTELYOU RD/STRATFORD RD
+nyc,20261117,betweenness,9,nyc/gtfs_busco:302228,0.042626740843939755,CORTELYOU RD / E 19 ST
+nyc,20261117,betweenness,10,nyc/gtfs_busco:404950,0.042449614588852935,E 34 ST/1 AV
+nyc,20261122,in_degree,1,nyc/gtfs_subway-2:701N,9.0,Flushing-Main St
+nyc,20261122,in_degree,2,nyc/gtfs_busco:550031,9.0,SUTPHIN BLVD/ARCHER AV
+nyc,20261122,in_degree,3,nyc/gtfs_si:200176,9.0,BAY ST/NICK LAPORTE PL
+nyc,20261122,in_degree,4,nyc/gtfs_subway-2:701S,8.0,Flushing-Main St
+nyc,20261122,in_degree,5,nyc/gtfs_subway-2:G14N,8.0,Jackson Hts-Roosevelt Av
+nyc,20261122,in_degree,6,nyc/gtfs_subway-2:G06N,8.0,Sutphin Blvd-Archer Av-JFK Airport
+nyc,20261122,in_degree,7,nyc/gtfs_busco:303259,8.0,LIVINGSTON ST/SMITH ST
+nyc,20261122,in_degree,8,nyc/gtfs_busco:303290,8.0,LIVINGSTON ST / SMITH ST
+nyc,20261122,in_degree,9,nyc/gtfs_busco:307840,8.0,FLATBUSH AV / NOSTRAND AV
+nyc,20261122,in_degree,10,nyc/gtfs_busco:553460,8.0,MAIN ST/ROOSEVELT AV
+nyc,20261122,out_degree,1,nyc/gtfs_busco:550031,10.0,SUTPHIN BLVD/ARCHER AV
+nyc,20261122,out_degree,2,nyc/gtfs_subway-2:701S,9.0,Flushing-Main St
+nyc,20261122,out_degree,3,nyc/gtfs_subway-2:701N,8.0,Flushing-Main St
+nyc,20261122,out_degree,4,nyc/gtfs_subway-2:G06S,8.0,Sutphin Blvd-Archer Av-JFK Airport
+nyc,20261122,out_degree,5,nyc/gtfs_subway-2:G14S,8.0,Jackson Hts-Roosevelt Av
+nyc,20261122,out_degree,6,nyc/gtfs_busco:303259,8.0,LIVINGSTON ST/SMITH ST
+nyc,20261122,out_degree,7,nyc/gtfs_busco:303290,8.0,LIVINGSTON ST / SMITH ST
+nyc,20261122,out_degree,8,nyc/gtfs_busco:307840,8.0,FLATBUSH AV / NOSTRAND AV
+nyc,20261122,out_degree,9,nyc/gtfs_busco:553460,8.0,MAIN ST/ROOSEVELT AV
+nyc,20261122,out_degree,10,nyc/gtfs_busco:505309,8.0,JAMAICA AV/150 ST
+nyc,20261122,pagerank,1,nyc/gtfs_subway-2:D43S,0.00037389275344694087,Coney Island-Stillwell Av
+nyc,20261122,pagerank,2,nyc/gtfs_subway-2:S31N,0.00032313792761920034,St George
+nyc,20261122,pagerank,3,nyc/gtfs_bx:403652,0.00032268048466743845,W 181 ST/AMSTERDAM AV
+nyc,20261122,pagerank,4,nyc/gtfs_busco:307840,0.00030612991712541287,FLATBUSH AV / NOSTRAND AV
+nyc,20261122,pagerank,5,nyc/gtfs_si:203650,0.00029578035267202704,BAY ST/BOROUGH PL
+nyc,20261122,pagerank,6,nyc/gtfs_subway-2:S31S,0.0002741535636195334,St George
+nyc,20261122,pagerank,7,nyc/gtfs_q:505225,0.00026902782728830776,MAIN ST/39 AV
+nyc,20261122,pagerank,8,nyc/gtfs_b:901463,0.0002617012030733665,CADMAN PLAZA WEST/TILLARY ST
+nyc,20261122,pagerank,9,nyc/gtfs_busco:303259,0.00025944035997339397,LIVINGSTON ST/SMITH ST
+nyc,20261122,pagerank,10,nyc/gtfs_subway-2:A55S,0.00025804205618395115,Euclid Av
+nyc,20261122,betweenness,1,nyc/gtfs_m:405375,0.0877022119127537,E 34 ST/5 AV
+nyc,20261122,betweenness,2,nyc/gtfs_subway-2:R20S,0.08731947696030433,14 St-Union Sq
+nyc,20261122,betweenness,3,nyc/gtfs_subway-2:Q01S,0.08684496629803287,Canal St
+nyc,20261122,betweenness,4,nyc/gtfs_subway-2:R17S,0.08642101600462408,34 St-Herald Sq
+nyc,20261122,betweenness,5,nyc/gtfs_m:400716,0.0861962951655475,W 34 ST/BROADWAY
+nyc,20261122,betweenness,6,nyc/gtfs_subway-2:R31N,0.0779761660381309,Atlantic Av-Barclays Ctr
+nyc,20261122,betweenness,7,nyc/gtfs_subway-2:R36N,0.07678086630337329,36 St
+nyc,20261122,betweenness,8,nyc/gtfs_subway-2:R31S,0.07567763380884639,Atlantic Av-Barclays Ctr
+nyc,20261122,betweenness,9,nyc/gtfs_subway-2:Q01N,0.07340440145292311,Canal St
+nyc,20261122,betweenness,10,nyc/gtfs_subway-2:G14N,0.06825197619759356,Jackson Hts-Roosevelt Av
+seattle,20261117,in_degree,1,seattle/google_transit:74450,7.0,South Kirkland Park & Ride
+seattle,20261117,in_degree,2,seattle/google_transit:71348,5.0,Sr 520 & Evergreen Point Rd
+seattle,20261117,in_degree,3,seattle/google_transit:1561,5.0,Alaskan Way S & S Jackson St
+seattle,20261117,in_degree,4,seattle/google_transit:25798,5.0,25th Ave NE & NE 80th St
+seattle,20261117,in_degree,5,seattle/google_transit:45320,5.0,S 2nd St & Shattuck Ave S
+seattle,20261117,in_degree,6,seattle/google_transit:60922,5.0,Tukwila International Blvd Station - Bay 2
+seattle,20261117,in_degree,7,seattle/google_transit:57453,5.0,Kent Sounder Station - Bay 3
+seattle,20261117,in_degree,8,seattle/google_transit:85541,5.0,Federal Way Downtown Station - Bay 11
+seattle,20261117,in_degree,9,seattle/google_transit:64140,5.0,N Mercer Way & 80th Ave SE - Bay 1
+seattle,20261117,in_degree,10,seattle/google_transit:71356,5.0,Sr 520 & 92nd Avenue Northeast
+seattle,20261117,out_degree,1,seattle/google_transit:74450,7.0,South Kirkland Park & Ride
+seattle,20261117,out_degree,2,seattle/google_transit:575,5.0,3rd Ave & Pike St
+seattle,20261117,out_degree,3,seattle/google_transit:1562,5.0,Alaskan Way S & S Jackson St
+seattle,20261117,out_degree,4,seattle/google_transit:46450,5.0,S 3rd St & Shattuck Ave S
+seattle,20261117,out_degree,5,seattle/google_transit:60922,5.0,Tukwila International Blvd Station - Bay 2
+seattle,20261117,out_degree,6,seattle/google_transit:81755,5.0,Bear Creek Park And Ride
+seattle,20261117,out_degree,7,seattle/google_transit:81301,5.0,Shoreline South/148th Station - Bay 2
+seattle,20261117,out_degree,8,seattle/google_transit:81295,5.0,1st Ave NE & N 145th St
+seattle,20261117,out_degree,9,seattle/40_gtfs:S05-T2,5.0,Star Lake
+seattle,20261117,out_degree,10,seattle/google_transit:10305,4.0,Fairview Ave N & Harrison St
+seattle,20261117,pagerank,1,seattle/google_transit:420,0.0008992579121535954,3rd Ave & Virginia St
+seattle,20261117,pagerank,2,seattle/google_transit:85541,0.0008400173143259732,Federal Way Downtown Station - Bay 11
+seattle,20261117,pagerank,3,seattle/google_transit:400,0.0007800945959058419,3rd Ave & Bell St
+seattle,20261117,pagerank,4,seattle/google_transit:81301,0.0007782552688878326,Shoreline South/148th Station - Bay 2
+seattle,20261117,pagerank,5,seattle/google_transit:548,0.0007226700724326016,3rd Ave & Madison St
+seattle,20261117,pagerank,6,seattle/google_transit:1561,0.0007013297632811038,Alaskan Way S & S Jackson St
+seattle,20261117,pagerank,7,seattle/google_transit:450,0.0006774683739858546,3rd Ave & Union St
+seattle,20261117,pagerank,8,seattle/google_transit:74450,0.0006737251202377793,South Kirkland Park & Ride
+seattle,20261117,pagerank,9,seattle/google_transit:570,0.0006372849302799639,3rd Ave & Union St
+seattle,20261117,pagerank,10,seattle/google_transit:1559,0.0006170349194005336,Alaskan Way & Columbia St
+seattle,20261117,betweenness,1,seattle/google_transit:25798,0.25424213621852254,25th Ave NE & NE 80th St
+seattle,20261117,betweenness,2,seattle/google_transit:75304,0.23507951612662614,NE 135th St & 1st Ave NE
+seattle,20261117,betweenness,3,seattle/google_transit:25755,0.2303719734604369,Montlake Blvd NE & NE Pacific Pl - Bay 4
+seattle,20261117,betweenness,4,seattle/google_transit:71336,0.22007007658636724,State Route 520 & NE 40th St
+seattle,20261117,betweenness,5,seattle/google_transit:71348,0.17241800557942477,Sr 520 & Evergreen Point Rd
+seattle,20261117,betweenness,6,seattle/google_transit:71359,0.17080825202888172,Sr 520 & 92nd Ave NE
+seattle,20261117,betweenness,7,seattle/google_transit:46479,0.1519236036519871,Renton Transit Center - Bay 4
+seattle,20261117,betweenness,8,seattle/google_transit:81295,0.1518614346506147,1st Ave NE & N 145th St
+seattle,20261117,betweenness,9,seattle/40_gtfs:99603,0.1466421652725417,Capitol Hill
+seattle,20261117,betweenness,10,seattle/40_gtfs:99605,0.1428372698860245,Univ of Washington
+seattle,20261122,in_degree,1,seattle/google_transit:45320,5.0,S 2nd St & Shattuck Ave S
+seattle,20261122,in_degree,2,seattle/google_transit:60922,5.0,Tukwila International Blvd Station - Bay 2
+seattle,20261122,in_degree,3,seattle/google_transit:85541,5.0,Federal Way Downtown Station - Bay 11
+seattle,20261122,in_degree,4,seattle/google_transit:74450,5.0,South Kirkland Park & Ride
+seattle,20261122,in_degree,5,seattle/google_transit:81301,5.0,Shoreline South/148th Station - Bay 2
+seattle,20261122,in_degree,6,seattle/google_transit:844,4.0,5th Ave S & S Weller St
+seattle,20261122,in_degree,7,seattle/google_transit:30635,4.0,4th Ave S & S Royal Brougham Way
+seattle,20261122,in_degree,8,seattle/google_transit:29270,4.0,E John St & Broadway  E - Bay 1
+seattle,20261122,in_degree,9,seattle/google_transit:41740,4.0,13th Ave S & S Bailey St
+seattle,20261122,in_degree,10,seattle/google_transit:84263,4.0,South Bellevue Station Bus Plaza - Bay 1
+seattle,20261122,out_degree,1,seattle/google_transit:575,5.0,3rd Ave & Pike St
+seattle,20261122,out_degree,2,seattle/google_transit:46450,5.0,S 3rd St & Shattuck Ave S
+seattle,20261122,out_degree,3,seattle/google_transit:60922,5.0,Tukwila International Blvd Station - Bay 2
+seattle,20261122,out_degree,4,seattle/google_transit:81301,5.0,Shoreline South/148th Station - Bay 2
+seattle,20261122,out_degree,5,seattle/google_transit:1690,4.0,3rd Ave & Vine St
+seattle,20261122,out_degree,6,seattle/google_transit:490,4.0,3rd Ave & Cherry St
+seattle,20261122,out_degree,7,seattle/google_transit:515,4.0,3rd Ave S & S Main St
+seattle,20261122,out_degree,8,seattle/google_transit:74450,4.0,South Kirkland Park & Ride
+seattle,20261122,out_degree,9,seattle/google_transit:84263,4.0,South Bellevue Station Bus Plaza - Bay 1
+seattle,20261122,out_degree,10,seattle/google_transit:81755,4.0,Bear Creek Park And Ride
+seattle,20261122,pagerank,1,seattle/google_transit:420,0.000930193700543271,3rd Ave & Virginia St
+seattle,20261122,pagerank,2,seattle/google_transit:81301,0.0009050205663565488,Shoreline South/148th Station - Bay 2
+seattle,20261122,pagerank,3,seattle/google_transit:85541,0.0008439629867950917,Federal Way Downtown Station - Bay 11
+seattle,20261122,pagerank,4,seattle/google_transit:400,0.0007762356958785857,3rd Ave & Bell St
+seattle,20261122,pagerank,5,seattle/google_transit:450,0.0007197343181793712,3rd Ave & Union St
+seattle,20261122,pagerank,6,seattle/google_transit:35317,0.0006647259924701804,Northgate Station - Bay 1
+seattle,20261122,pagerank,7,seattle/google_transit:46440,0.000659267675732143,S 3rd St & Rainier Ave S
+seattle,20261122,pagerank,8,seattle/google_transit:74450,0.0006332465097879561,South Kirkland Park & Ride
+seattle,20261122,pagerank,9,seattle/google_transit:60922,0.0006295361438073597,Tukwila International Blvd Station - Bay 2
+seattle,20261122,pagerank,10,seattle/google_transit:548,0.0006112067300086134,3rd Ave & Madison St
+seattle,20261122,betweenness,1,seattle/40_gtfs:623,0.21742356422268738,Int'l Dist/Chinatown
+seattle,20261122,betweenness,2,seattle/40_gtfs:455,0.1909153157627746,Symphony
+seattle,20261122,betweenness,3,seattle/40_gtfs:99610,0.18149147841622124,Capitol Hill
+seattle,20261122,betweenness,4,seattle/40_gtfs:1108,0.1717583870564479,Westlake
+seattle,20261122,betweenness,5,seattle/40_gtfs:99101,0.17097957224912735,Stadium
+seattle,20261122,betweenness,6,seattle/40_gtfs:99603,0.14790237012994248,Capitol Hill
+seattle,20261122,betweenness,7,seattle/40_gtfs:565,0.13757448049911383,Symphony
+seattle,20261122,betweenness,8,seattle/40_gtfs:501,0.13655447163758908,Pioneer Square
+seattle,20261122,betweenness,9,seattle/google_transit:81301,0.12988004603399436,Shoreline South/148th Station - Bay 2
+seattle,20261122,betweenness,10,seattle/40_gtfs:99260,0.1284514226134269,Stadium

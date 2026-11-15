@@ -1,0 +1,14 @@
+city,feed,source_format
+seattle,seattle/google_transit,directory
+seattle,seattle/40_gtfs,directory
+chicago,chicago/google_transit,directory
+boston,boston/MBTA_GTFS,directory
+los_angeles,los_angeles/gtfs_bus,zip
+los_angeles,los_angeles/gtfs_rail,zip
+nyc,nyc/gtfs_subway-2,directory
+nyc,nyc/gtfs_busco,directory
+nyc,nyc/gtfs_bx,directory
+nyc,nyc/gtfs_b,directory
+nyc,nyc/gtfs_q,directory
+nyc,nyc/gtfs_m,directory
+nyc,nyc/gtfs_si,directory

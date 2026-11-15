@@ -1,0 +1,3159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="transfer_connections" attr.type="long"/>
+<key id="d1" for="edge" attr.name="shared_stops" attr.type="long"/>
+<key id="d0" for="node" attr.name="feed" attr.type="string"/>
+<graph edgedefault="undirected"><node id="los_angeles/gtfs_bus:206-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:204-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:754-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:210-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:128-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:205-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:232-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:111-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:40-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:207-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:117-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:246-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:125-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:120-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:127-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:344-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:611-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:162-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:164-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:236-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:244-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:165-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:102-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:108-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:110-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:212-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:55-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:94-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:158-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:18-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:45-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:70-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:76-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:78-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:260-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:487-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:660-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:665-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:296-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:501-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:690-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:179-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:267-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:901-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:90-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:115-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:169-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:224-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:237-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:53-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:62-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:66-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:460-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:16-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:51-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:601-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:105-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:60-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:230-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:222-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:265-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:287-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:268-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:93-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:234-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:294-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:150-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:20-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:910-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:161-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:92-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:167-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:240-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:74-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:152-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:720-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:154-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:155-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:242-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:166-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:761-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:2-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:251-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:218-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:81-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:35-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:134-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:10-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:33-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:4-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:14-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:233-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:28-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:30-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:617-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:182-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:602-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:258-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:605-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:180-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:217-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:266-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:662-13201">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_bus:697-13196">
+  <data key="d0">los_angeles/gtfs_bus</data>
+</node>
+<node id="los_angeles/gtfs_rail:801">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<node id="los_angeles/gtfs_rail:802">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<node id="los_angeles/gtfs_rail:805">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<node id="los_angeles/gtfs_rail:803">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<node id="los_angeles/gtfs_rail:807">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<node id="los_angeles/gtfs_rail:804">
+  <data key="d0">los_angeles/gtfs_rail</data>
+</node>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:204-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:754-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:206-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_bus:754-13201">
+  <data key="d1">30</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:204-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:754-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:754-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:754-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:754-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:40-13201">
+  <data key="d1">33</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:344-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:207-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:222-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:105-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:18-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:66-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:210-13201" target="los_angeles/gtfs_rail:807">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:128-13201" target="los_angeles/gtfs_bus:125-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:128-13201" target="los_angeles/gtfs_bus:127-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:128-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:232-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:246-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:344-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:55-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:260-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:205-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:246-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:111-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:117-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:40-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_bus:125-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:232-13201" target="los_angeles/gtfs_rail:807">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">23</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:611-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:40-13201">
+  <data key="d1">21</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:110-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:212-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:125-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:117-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:111-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:117-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:344-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:76-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:45-13201">
+  <data key="d1">23</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:55-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:105-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:212-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:70-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_rail:807">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:40-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:18-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_bus:66-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:207-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">22</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:265-13201">
+  <data key="d1">12</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:266-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:260-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:117-13201" target="los_angeles/gtfs_rail:807">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:246-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:246-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:246-13201" target="los_angeles/gtfs_bus:344-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:125-13201" target="los_angeles/gtfs_bus:127-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:125-13201" target="los_angeles/gtfs_bus:120-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:125-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:125-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:260-13201">
+  <data key="d1">27</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:265-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:127-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:45-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">12</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:55-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:212-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:120-13201" target="los_angeles/gtfs_rail:807">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:127-13201" target="los_angeles/gtfs_bus:45-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:127-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:127-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:127-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:344-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:105-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:102-13201">
+  <data key="d1">24</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:110-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:108-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:260-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:611-13201" target="los_angeles/gtfs_bus:55-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:164-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:165-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:161-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:501-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:162-13201" target="los_angeles/gtfs_bus:94-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:165-13201">
+  <data key="d1">23</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:94-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:296-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:237-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:164-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:237-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:230-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:224-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:234-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:236-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:244-13201" target="los_angeles/gtfs_bus:158-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:244-13201" target="los_angeles/gtfs_bus:167-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:244-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:244-13201" target="los_angeles/gtfs_bus:601-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">30</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:94-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:296-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:601-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:165-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:108-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:212-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:110-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_bus:697-13196">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:102-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">4</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:108-13201" target="los_angeles/gtfs_bus:110-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:108-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:108-13201" target="los_angeles/gtfs_bus:212-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:108-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:108-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:110-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:212-13201" target="los_angeles/gtfs_bus:115-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:212-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:212-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:212-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:70-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:76-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:45-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:16-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:18-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:55-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:296-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">22</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">38</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:501-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:70-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:76-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:94-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:158-13201" target="los_angeles/gtfs_bus:242-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:158-13201" target="los_angeles/gtfs_bus:167-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:158-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:158-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:66-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:16-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:18-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:45-13201" target="los_angeles/gtfs_bus:70-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:260-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:76-13201">
+  <data key="d1">24</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">26</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:268-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:287-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:70-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:78-13201">
+  <data key="d1">23</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:665-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">14</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:268-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:287-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:487-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:76-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:487-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:179-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:665-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:605-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:53-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:78-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:660-13201">
+  <data key="d1">30</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:179-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_bus:662-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:260-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:487-13201" target="los_angeles/gtfs_bus:266-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:487-13201" target="los_angeles/gtfs_bus:268-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:487-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:660-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:660-13201" target="los_angeles/gtfs_bus:179-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:660-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:660-13201" target="los_angeles/gtfs_bus:662-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:660-13201" target="los_angeles/gtfs_bus:501-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:665-13201" target="los_angeles/gtfs_bus:179-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:665-13201" target="los_angeles/gtfs_bus:74-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:665-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:665-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:665-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">17</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:296-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:224-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:662-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:501-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:690-13201" target="los_angeles/gtfs_bus:234-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:690-13201" target="los_angeles/gtfs_bus:224-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:690-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:690-13201" target="los_angeles/gtfs_bus:90-13201">
+  <data key="d1">12</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:179-13201" target="los_angeles/gtfs_bus:287-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:179-13201" target="los_angeles/gtfs_bus:267-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:179-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:179-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:267-13201" target="los_angeles/gtfs_bus:266-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:267-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">21</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:267-13201" target="los_angeles/gtfs_bus:662-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:267-13201" target="los_angeles/gtfs_bus:268-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:267-13201" target="los_angeles/gtfs_bus:287-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:901-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:901-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:901-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:93-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:169-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:90-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:115-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:115-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:115-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:222-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:167-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:169-13201" target="los_angeles/gtfs_bus:237-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">32</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">40</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:234-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:230-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:222-13201">
+  <data key="d1">23</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:224-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:167-13201">
+  <data key="d1">12</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:166-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:237-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:16-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:62-13201">
+  <data key="d1">21</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:53-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:66-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:16-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:460-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:62-13201" target="los_angeles/gtfs_bus:605-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:66-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:66-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:66-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:66-13201" target="los_angeles/gtfs_bus:51-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:66-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:16-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:460-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:105-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:218-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:617-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:16-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:51-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:601-13201" target="los_angeles/gtfs_bus:150-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:601-13201" target="los_angeles/gtfs_bus:161-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:617-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:60-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:105-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:20-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:910-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:60-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:218-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:234-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:230-13201" target="los_angeles/gtfs_bus:222-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">17</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">15</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:222-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:265-13201" target="los_angeles/gtfs_bus:266-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:265-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:287-13201" target="los_angeles/gtfs_bus:268-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:268-13201" target="los_angeles/gtfs_bus:266-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:93-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:294-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:234-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:294-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">12</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:294-13201" target="los_angeles/gtfs_bus:92-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:294-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:294-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:150-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:150-13201" target="los_angeles/gtfs_bus:161-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:150-13201" target="los_angeles/gtfs_bus:242-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:720-13201">
+  <data key="d1">51</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:134-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:20-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:910-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:166-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:92-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:166-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:242-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:240-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:152-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:167-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:240-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:240-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:240-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:240-13201" target="los_angeles/gtfs_bus:218-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:251-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:605-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:258-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:74-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">4</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:152-13201" target="los_angeles/gtfs_bus:154-13201">
+  <data key="d1">8</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:152-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:152-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_bus:134-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:720-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:154-13201" target="los_angeles/gtfs_bus:155-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:154-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:155-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:155-13201" target="los_angeles/gtfs_bus:761-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:242-13201" target="los_angeles/gtfs_bus:166-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:761-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">53</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:761-13201" target="los_angeles/gtfs_bus:2-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:761-13201" target="los_angeles/gtfs_bus:602-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:761-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:233-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:35-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:602-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">19</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:2-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_bus:81-13201">
+  <data key="d1">18</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_bus:605-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:251-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:218-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">13</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:218-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:218-13201" target="los_angeles/gtfs_bus:617-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:218-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:180-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:182-13201">
+  <data key="d1">24</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:10-13201">
+  <data key="d1">11</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:81-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_bus:14-13201">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:35-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:134-13201" target="los_angeles/gtfs_bus:602-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:134-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:134-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_bus:33-13201">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">9</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_rail:805">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:10-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:33-13201" target="los_angeles/gtfs_bus:4-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:33-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:33-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:33-13201" target="los_angeles/gtfs_bus:617-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:4-13201" target="los_angeles/gtfs_bus:28-13201">
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:4-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:4-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:4-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:14-13201" target="los_angeles/gtfs_bus:617-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:14-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:14-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:233-13201" target="los_angeles/gtfs_bus:602-13201">
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:233-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:28-13201" target="los_angeles/gtfs_bus:30-13201">
+  <data key="d1">10</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:30-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:30-13201" target="los_angeles/gtfs_rail:801">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:182-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:605-13201" target="los_angeles/gtfs_rail:804">
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:180-13201" target="los_angeles/gtfs_bus:217-13201">
+  <data key="d1">59</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:180-13201" target="los_angeles/gtfs_bus:662-13201">
+  <data key="d1">7</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:180-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:217-13201" target="los_angeles/gtfs_rail:802">
+  <data key="d1">0</data>
+  <data key="d2">3</data>
+</edge>
+<edge source="los_angeles/gtfs_bus:266-13201" target="los_angeles/gtfs_rail:803">
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+</edge>
+<edge source="los_angeles/gtfs_rail:801" target="los_angeles/gtfs_rail:804">
+  <data key="d1">5</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_rail:802" target="los_angeles/gtfs_rail:805">
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="los_angeles/gtfs_rail:803" target="los_angeles/gtfs_rail:807">
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+</edge>
+</graph></graphml>

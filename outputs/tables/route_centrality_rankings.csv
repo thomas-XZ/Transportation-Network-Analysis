@@ -1,0 +1,201 @@
+city,date,metric,rank,route_node,value,route_short_name,route_long_name
+boston,20261117,degree,1,boston/MBTA_GTFS:15,47.0,15,Fields Corner Station - Ruggles Station
+boston,20261117,degree,2,boston/MBTA_GTFS:39,42.0,39,Forest Hills Station - Back Bay Station
+boston,20261117,degree,3,boston/MBTA_GTFS:57,34.0,57,Watertown Yard - Kenmore Station
+boston,20261117,degree,4,boston/MBTA_GTFS:19,32.0,19,Fields Corner Station - Kenmore or Ruggles Station
+boston,20261117,degree,5,boston/MBTA_GTFS:22,31.0,22,Ashmont Station - Ruggles Station via Talbot Avenue
+boston,20261117,degree,6,boston/MBTA_GTFS:36,31.0,36,Millennium Park or VA Hospital - Forest Hills Station
+boston,20261117,degree,7,boston/MBTA_GTFS:28,30.0,28,Mattapan Station - Ruggles Station
+boston,20261117,degree,8,boston/MBTA_GTFS:66,28.0,66,Harvard Square - Nubian Station
+boston,20261117,degree,9,boston/MBTA_GTFS:9,28.0,9,City Point - Copley Square
+boston,20261117,degree,10,boston/MBTA_GTFS:85,26.0,85,Assembly Row - Ruggles Station
+boston,20261117,betweenness,1,boston/MBTA_GTFS:15,0.12314812731667485,15,Fields Corner Station - Ruggles Station
+boston,20261117,betweenness,2,boston/MBTA_GTFS:66,0.07159756865739328,66,Harvard Square - Nubian Station
+boston,20261117,betweenness,3,boston/MBTA_GTFS:39,0.06787225008662917,39,Forest Hills Station - Back Bay Station
+boston,20261117,betweenness,4,boston/MBTA_GTFS:57,0.061139210655032125,57,Watertown Yard - Kenmore Station
+boston,20261117,betweenness,5,boston/MBTA_GTFS:426,0.0556398844210145,426,"Central Square, Lynn - Haymarket or Wonderland Station"
+boston,20261117,betweenness,6,boston/MBTA_GTFS:116,0.05316366411397634,116,Wonderland Station - Maverick Station
+boston,20261117,betweenness,7,boston/MBTA_GTFS:85,0.0417561737370374,85,Assembly Row - Ruggles Station
+boston,20261117,betweenness,8,boston/MBTA_GTFS:109,0.03913402517304576,109,Linden Square - Harvard Square via Sullivan
+boston,20261117,betweenness,9,boston/MBTA_GTFS:450,0.03206105628889503,450,Salem Depot - Wonderland or Haymarket Station
+boston,20261117,betweenness,10,boston/MBTA_GTFS:77,0.024543784319282388,77,Arlington Heights - Harvard Station
+boston,20261122,degree,1,boston/MBTA_GTFS:15,28.0,15,Fields Corner Station - Ruggles Station
+boston,20261122,degree,2,boston/MBTA_GTFS:66,21.0,66,Harvard Square - Nubian Station
+boston,20261122,degree,3,boston/MBTA_GTFS:8,18.0,8,Harbor Point - Kenmore Station
+boston,20261122,degree,4,boston/MBTA_GTFS:47,18.0,47,"Central Square, Cambridge - Broadway Station"
+boston,20261122,degree,5,boston/MBTA_GTFS:96,16.0,96,Medford Square - Harvard Station
+boston,20261122,degree,6,boston/MBTA_GTFS:28,16.0,28,Mattapan Station - Ruggles Station
+boston,20261122,degree,7,boston/MBTA_GTFS:23,16.0,23,Ashmont Station - Ruggles Station via Washington Street
+boston,20261122,degree,8,boston/MBTA_GTFS:109,15.0,109,Linden Square - Harvard Square via Sullivan
+boston,20261122,degree,9,boston/MBTA_GTFS:22,15.0,22,Ashmont Station - Ruggles Station via Talbot Avenue
+boston,20261122,degree,10,boston/MBTA_GTFS:108,14.0,108,Linden Square - Wellington Station
+boston,20261122,betweenness,1,boston/MBTA_GTFS:15,0.19658015616982544,15,Fields Corner Station - Ruggles Station
+boston,20261122,betweenness,2,boston/MBTA_GTFS:66,0.12375696786182132,66,Harvard Square - Nubian Station
+boston,20261122,betweenness,3,boston/MBTA_GTFS:116,0.09315753695260523,116,Wonderland Station - Maverick Station
+boston,20261122,betweenness,4,boston/MBTA_GTFS:109,0.0681214441472869,109,Linden Square - Harvard Square via Sullivan
+boston,20261122,betweenness,5,boston/MBTA_GTFS:171,0.050803152862588956,171,Logan Airport Terminals - Nubian Station
+boston,20261122,betweenness,6,boston/MBTA_GTFS:215,0.0477512626288298,215,Quincy Center Station - Ashmont Station via West Quincy
+boston,20261122,betweenness,7,boston/MBTA_GTFS:104,0.0449118087896859,104,Malden Center Station - Airport Station
+boston,20261122,betweenness,8,boston/MBTA_GTFS:39,0.04464079626790168,39,Forest Hills Station - Back Bay Station
+boston,20261122,betweenness,9,boston/MBTA_GTFS:96,0.036843973223452495,96,Medford Square - Harvard Station
+boston,20261122,betweenness,10,boston/MBTA_GTFS:93,0.035118354328166845,93,Sullivan Square Station - Downtown via Bunker Hill Street
+chicago,20261117,degree,1,chicago/google_transit:3,39.0,3,King Drive
+chicago,20261117,degree,2,chicago/google_transit:151,39.0,151,Sheridan
+chicago,20261117,degree,3,chicago/google_transit:4,38.0,4,Cottage Grove
+chicago,20261117,degree,4,chicago/google_transit:6,35.0,6,Jackson Park Express
+chicago,20261117,degree,5,chicago/google_transit:62,33.0,62,Archer
+chicago,20261117,degree,6,chicago/google_transit:2,33.0,2,Hyde Park Express
+chicago,20261117,degree,7,chicago/google_transit:X4,33.0,X4,Cottage Grove Express
+chicago,20261117,degree,8,chicago/google_transit:157,32.0,157,Streeterville/Taylor
+chicago,20261117,degree,9,chicago/google_transit:28,31.0,28,Stony Island
+chicago,20261117,degree,10,chicago/google_transit:26,31.0,26,South Shore Express
+chicago,20261117,betweenness,1,chicago/google_transit:62,0.1044431799703629,62,Archer
+chicago,20261117,betweenness,2,chicago/google_transit:56,0.07677604383525698,56,Milwaukee
+chicago,20261117,betweenness,3,chicago/google_transit:151,0.06653615463961204,151,Sheridan
+chicago,20261117,betweenness,4,chicago/google_transit:4,0.046900329333102175,4,Cottage Grove
+chicago,20261117,betweenness,5,chicago/google_transit:3,0.04345041189287281,3,King Drive
+chicago,20261117,betweenness,6,chicago/google_transit:6,0.04300858408431057,6,Jackson Park Express
+chicago,20261117,betweenness,7,chicago/google_transit:157,0.03739597955461563,157,Streeterville/Taylor
+chicago,20261117,betweenness,8,chicago/google_transit:28,0.03652585953847225,28,Stony Island
+chicago,20261117,betweenness,9,chicago/google_transit:22,0.03441306792254562,22,Clark
+chicago,20261117,betweenness,10,chicago/google_transit:24,0.030757741577940017,24,Wentworth
+chicago,20261122,degree,1,chicago/google_transit:4,24.0,4,Cottage Grove
+chicago,20261122,degree,2,chicago/google_transit:6,24.0,6,Jackson Park Express
+chicago,20261122,degree,3,chicago/google_transit:62,23.0,62,Archer
+chicago,20261122,degree,4,chicago/google_transit:3,22.0,3,King Drive
+chicago,20261122,degree,5,chicago/google_transit:151,21.0,151,Sheridan
+chicago,20261122,degree,6,chicago/google_transit:146,20.0,146,Inner Lake Shore/Michigan Express
+chicago,20261122,degree,7,chicago/google_transit:56,20.0,56,Milwaukee
+chicago,20261122,degree,8,chicago/google_transit:J14,18.0,J14,Jeffery Jump
+chicago,20261122,degree,9,chicago/google_transit:60,18.0,60,Blue Island/26th
+chicago,20261122,degree,10,chicago/google_transit:10,17.0,10,Obama Presidential Center/Museum of Science & Industry Express 
+chicago,20261122,betweenness,1,chicago/google_transit:62,0.11748650067516211,62,Archer
+chicago,20261122,betweenness,2,chicago/google_transit:56,0.10227905361915539,56,Milwaukee
+chicago,20261122,betweenness,3,chicago/google_transit:4,0.09731406678763536,4,Cottage Grove
+chicago,20261122,betweenness,4,chicago/google_transit:6,0.08871741341085988,6,Jackson Park Express
+chicago,20261122,betweenness,5,chicago/google_transit:151,0.058028523706693376,151,Sheridan
+chicago,20261122,betweenness,6,chicago/google_transit:3,0.047876593076199354,3,King Drive
+chicago,20261122,betweenness,7,chicago/google_transit:95,0.043821377665194276,95,95th
+chicago,20261122,betweenness,8,chicago/google_transit:35,0.04339581479275216,35,31st/35th
+chicago,20261122,betweenness,9,chicago/google_transit:36,0.041107500409621314,36,Broadway
+chicago,20261122,betweenness,10,chicago/google_transit:N5,0.04051309423236632,N5,South Shore Night Bus
+los_angeles,20261117,degree,1,los_angeles/gtfs_bus:60-13201,30.0,60,Metro Local Line
+los_angeles,20261117,degree,2,los_angeles/gtfs_bus:92-13201,29.0,92,Metro Local Line
+los_angeles,20261117,degree,3,los_angeles/gtfs_bus:120-13201,28.0,120,Metro Local Line
+los_angeles,20261117,degree,4,los_angeles/gtfs_bus:55-13201,28.0,55,Metro Local Line
+los_angeles,20261117,degree,5,los_angeles/gtfs_bus:81-13201,28.0,81,Metro Local Line
+los_angeles,20261117,degree,6,los_angeles/gtfs_bus:4-13201,27.0,4,Metro Local Line
+los_angeles,20261117,degree,7,los_angeles/gtfs_bus:40-13201,26.0,40,Metro Local Line
+los_angeles,20261117,degree,8,los_angeles/gtfs_bus:460-13201,26.0,460,Metro Express Line
+los_angeles,20261117,degree,9,los_angeles/gtfs_bus:94-13201,25.0,94,Metro Local Line
+los_angeles,20261117,degree,10,los_angeles/gtfs_bus:70-13201,25.0,70,Metro Local Line
+los_angeles,20261117,betweenness,1,los_angeles/gtfs_bus:92-13201,0.1091436566721354,92,Metro Local Line
+los_angeles,20261117,betweenness,2,los_angeles/gtfs_bus:94-13201,0.05836473881322918,94,Metro Local Line
+los_angeles,20261117,betweenness,3,los_angeles/gtfs_rail:804,0.05031606346798469,,Metro E Line
+los_angeles,20261117,betweenness,4,los_angeles/gtfs_bus:40-13201,0.04950515807090753,40,Metro Local Line
+los_angeles,20261117,betweenness,5,los_angeles/gtfs_bus:90-13201,0.044871854032251336,90,Metro Local Line
+los_angeles,20261117,betweenness,6,los_angeles/gtfs_rail:802,0.044274433293717115,,Metro B Line
+los_angeles,20261117,betweenness,7,los_angeles/gtfs_bus:761-13201,0.03949766306396746,761,Metro Rapid Line
+los_angeles,20261117,betweenness,8,los_angeles/gtfs_bus:120-13201,0.034583476408985195,120,Metro Local Line
+los_angeles,20261117,betweenness,9,los_angeles/gtfs_bus:233-13201,0.03377724889405948,233,Metro Local Line
+los_angeles,20261117,betweenness,10,los_angeles/gtfs_bus:60-13201,0.033186194191765904,60,Metro Local Line
+los_angeles,20261122,degree,1,los_angeles/gtfs_bus:92-13201,29.0,92,Metro Local Line
+los_angeles,20261122,degree,2,los_angeles/gtfs_bus:60-13201,28.0,60,Metro Local Line
+los_angeles,20261122,degree,3,los_angeles/gtfs_bus:55-13201,27.0,55,Metro Local Line
+los_angeles,20261122,degree,4,los_angeles/gtfs_bus:81-13201,27.0,81,Metro Local Line
+los_angeles,20261122,degree,5,los_angeles/gtfs_bus:4-13201,27.0,4,Metro Local Line
+los_angeles,20261122,degree,6,los_angeles/gtfs_bus:40-13201,26.0,40,Metro Local Line
+los_angeles,20261122,degree,7,los_angeles/gtfs_bus:120-13201,26.0,120,Metro Local Line
+los_angeles,20261122,degree,8,los_angeles/gtfs_bus:94-13201,25.0,94,Metro Local Line
+los_angeles,20261122,degree,9,los_angeles/gtfs_bus:33-13201,24.0,33,Metro Local Line
+los_angeles,20261122,degree,10,los_angeles/gtfs_bus:70-13201,23.0,70,Metro Local Line
+los_angeles,20261122,betweenness,1,los_angeles/gtfs_bus:92-13201,0.10945070206666764,92,Metro Local Line
+los_angeles,20261122,betweenness,2,los_angeles/gtfs_bus:94-13201,0.06168580664075943,94,Metro Local Line
+los_angeles,20261122,betweenness,3,los_angeles/gtfs_bus:40-13201,0.058457687533583096,40,Metro Local Line
+los_angeles,20261122,betweenness,4,los_angeles/gtfs_bus:90-13201,0.05081308591439302,90,Metro Local Line
+los_angeles,20261122,betweenness,5,los_angeles/gtfs_rail:802,0.04765064930910001,,Metro B Line
+los_angeles,20261122,betweenness,6,los_angeles/gtfs_rail:804,0.04273460109761221,,Metro E Line
+los_angeles,20261122,betweenness,7,los_angeles/gtfs_bus:120-13201,0.03423902335732858,120,Metro Local Line
+los_angeles,20261122,betweenness,8,los_angeles/gtfs_bus:60-13201,0.03248517430393075,60,Metro Local Line
+los_angeles,20261122,betweenness,9,los_angeles/gtfs_bus:81-13201,0.03224654072912675,81,Metro Local Line
+los_angeles,20261122,betweenness,10,los_angeles/gtfs_bus:761-13201,0.031063803730307756,761,Metro Rapid Line
+nyc,20261117,degree,1,nyc/gtfs_b:X28,95.0,X28,Sea Gate / Bensonhurst - Manhattan Express
+nyc,20261117,degree,2,nyc/gtfs_b:X27,92.0,X27,Bay Ridge - Manhattan Express
+nyc,20261117,degree,3,nyc/gtfs_subway-2:F,89.0,F,Queens Blvd Express/6 Av Local
+nyc,20261117,degree,4,nyc/gtfs_si:SIM4C,89.0,SIM4C,Huguenot - Manhattan Express
+nyc,20261117,degree,5,nyc/gtfs_si:SIM33C,88.0,SIM33C, Mariners Harbor - Greenwich Village Express
+nyc,20261117,degree,6,nyc/gtfs_si:SIM3C,88.0,SIM3C,Pt. Richmond - Manhattan Express
+nyc,20261117,degree,7,nyc/gtfs_si:SIM1C,87.0,SIM1C,Eltingville - Manhattan Express
+nyc,20261117,degree,8,nyc/gtfs_si:SIM31,86.0,SIM31, Eltingville - Midtown Manhattan Express
+nyc,20261117,degree,9,nyc/gtfs_b:X38,85.0,X38,Sea Gate / Bensonhurst - Midtown Manhattan Express
+nyc,20261117,degree,10,nyc/gtfs_b:X37,82.0,X37,Bay Ridge - Midtown Manhattan Express
+nyc,20261117,betweenness,1,nyc/gtfs_subway-2:F,0.04947464075581601,F,Queens Blvd Express/6 Av Local
+nyc,20261117,betweenness,2,nyc/gtfs_subway-2:E,0.038622092298144554,E,8 Avenue Local
+nyc,20261117,betweenness,3,nyc/gtfs_subway-2:2,0.03478352280048276,2,7 Avenue Express
+nyc,20261117,betweenness,4,nyc/gtfs_subway-2:5,0.03003562622900171,5,Lexington Avenue Express
+nyc,20261117,betweenness,5,nyc/gtfs_subway-2:4,0.028461260837660686,4,Lexington Avenue Express
+nyc,20261117,betweenness,6,nyc/gtfs_si:SIM33C,0.02392832886170511,SIM33C, Mariners Harbor - Greenwich Village Express
+nyc,20261117,betweenness,7,nyc/gtfs_subway-2:A,0.02344421639306745,A,8 Avenue Express
+nyc,20261117,betweenness,8,nyc/gtfs_subway-2:FX,0.022742323813193504,FX,Brooklyn F Express
+nyc,20261117,betweenness,9,nyc/gtfs_m:M101,0.02271428207484552,M101,East Village - Fort George
+nyc,20261117,betweenness,10,nyc/gtfs_subway-2:M,0.022632363855638767,M,Queens Blvd Local/6 Av Local
+nyc,20261122,degree,1,nyc/gtfs_subway-2:F,68.0,F,Queens Blvd Express/6 Av Local
+nyc,20261122,degree,2,nyc/gtfs_subway-2:2,61.0,2,7 Avenue Express
+nyc,20261122,degree,3,nyc/gtfs_subway-2:4,54.0,4,Lexington Avenue Express
+nyc,20261122,degree,4,nyc/gtfs_subway-2:E,47.0,E,8 Avenue Local
+nyc,20261122,degree,5,nyc/gtfs_m:M3,47.0,M3,Fort George - East Village
+nyc,20261122,degree,6,nyc/gtfs_b:X28,46.0,X28,Sea Gate / Bensonhurst - Manhattan Express
+nyc,20261122,degree,7,nyc/gtfs_b:X27,42.0,X27,Bay Ridge - Manhattan Express
+nyc,20261122,degree,8,nyc/gtfs_si:SIM3C,42.0,SIM3C,Pt. Richmond - Manhattan Express
+nyc,20261122,degree,9,nyc/gtfs_subway-2:A,41.0,A,8 Avenue Express
+nyc,20261122,degree,10,nyc/gtfs_subway-2:R,41.0,R,Broadway Local
+nyc,20261122,betweenness,1,nyc/gtfs_subway-2:F,0.12345725022918894,F,Queens Blvd Express/6 Av Local
+nyc,20261122,betweenness,2,nyc/gtfs_subway-2:2,0.07378859425868328,2,7 Avenue Express
+nyc,20261122,betweenness,3,nyc/gtfs_subway-2:E,0.05876579885120486,E,8 Avenue Local
+nyc,20261122,betweenness,4,nyc/gtfs_subway-2:4,0.05517123433628864,4,Lexington Avenue Express
+nyc,20261122,betweenness,5,nyc/gtfs_q:Q44+,0.049576901631741825,Q44-SBS,Bronx Zoo - Jamaica
+nyc,20261122,betweenness,6,nyc/gtfs_subway-2:A,0.039581626026121,A,8 Avenue Express
+nyc,20261122,betweenness,7,nyc/gtfs_subway-2:R,0.03621955166975733,R,Broadway Local
+nyc,20261122,betweenness,8,nyc/gtfs_subway-2:Q,0.0336363224606973,Q,Broadway Express
+nyc,20261122,betweenness,9,nyc/gtfs_si:SIM1C,0.031839994104122304,SIM1C,Eltingville - Manhattan Express
+nyc,20261122,betweenness,10,nyc/gtfs_si:SIM3C,0.03171935261102189,SIM3C,Pt. Richmond - Manhattan Express
+seattle,20261117,degree,1,seattle/40_gtfs:100479,62.0,1 Line,Lynnwood - Federal Way
+seattle,20261117,degree,2,seattle/40_gtfs:2LINE,61.0,2 Line,Lynnwood - Downtown Redmond
+seattle,20261117,degree,3,seattle/google_transit:102767,50.0,547,
+seattle,20261117,degree,4,seattle/google_transit:100219,44.0,4,
+seattle,20261117,degree,5,seattle/google_transit:102574,44.0,40,
+seattle,20261117,degree,6,seattle/google_transit:100264,43.0,70,
+seattle,20261117,degree,7,seattle/google_transit:100023,41.0,124,
+seattle,20261117,degree,8,seattle/google_transit:100089,40.0,2,
+seattle,20261117,degree,9,seattle/google_transit:100173,39.0,3,
+seattle,20261117,degree,10,seattle/google_transit:100252,39.0,62,
+seattle,20261117,betweenness,1,seattle/40_gtfs:100479,0.14777335613294965,1 Line,Lynnwood - Federal Way
+seattle,20261117,betweenness,2,seattle/40_gtfs:2LINE,0.12451825048703777,2 Line,Lynnwood - Downtown Redmond
+seattle,20261117,betweenness,3,seattle/google_transit:102767,0.07954644715032955,547,
+seattle,20261117,betweenness,4,seattle/google_transit:102734,0.05706670455585062,566,
+seattle,20261117,betweenness,5,seattle/google_transit:102765,0.03487484216001602,902,
+seattle,20261117,betweenness,6,seattle/google_transit:100045,0.023921955400345616,150,
+seattle,20261117,betweenness,7,seattle/google_transit:100133,0.022556928668549213,240,
+seattle,20261117,betweenness,8,seattle/google_transit:102574,0.022551275124846535,40,
+seattle,20261117,betweenness,9,seattle/google_transit:102754,0.021559909897527513,256,
+seattle,20261117,betweenness,10,seattle/google_transit:100264,0.02026932645729161,70,
+seattle,20261122,degree,1,seattle/40_gtfs:100479,53.0,1 Line,Lynnwood - Federal Way
+seattle,20261122,degree,2,seattle/40_gtfs:2LINE,52.0,2 Line,Lynnwood - Downtown Redmond
+seattle,20261122,degree,3,seattle/google_transit:102574,38.0,40,
+seattle,20261122,degree,4,seattle/google_transit:102767,38.0,547,
+seattle,20261122,degree,5,seattle/google_transit:100023,35.0,124,
+seattle,20261122,degree,6,seattle/google_transit:100219,34.0,4,
+seattle,20261122,degree,7,seattle/google_transit:100264,34.0,70,
+seattle,20261122,degree,8,seattle/google_transit:100173,33.0,3,
+seattle,20261122,degree,9,seattle/google_transit:100089,32.0,2,
+seattle,20261122,degree,10,seattle/google_transit:100252,32.0,62,
+seattle,20261122,betweenness,1,seattle/40_gtfs:100479,0.2169953242895017,1 Line,Lynnwood - Federal Way
+seattle,20261122,betweenness,2,seattle/40_gtfs:2LINE,0.14261167822832804,2 Line,Lynnwood - Downtown Redmond
+seattle,20261122,betweenness,3,seattle/google_transit:102767,0.11050726022081325,547,
+seattle,20261122,betweenness,4,seattle/google_transit:102720,0.05547686284399972,160,
+seattle,20261122,betweenness,5,seattle/google_transit:102765,0.04960162009770615,902,
+seattle,20261122,betweenness,6,seattle/google_transit:100133,0.0333773989542633,240,
+seattle,20261122,betweenness,7,seattle/google_transit:100005,0.030819244244890607,106,
+seattle,20261122,betweenness,8,seattle/google_transit:102619,0.030522006104109295,F Line,
+seattle,20261122,betweenness,9,seattle/google_transit:102574,0.02970978881734284,40,
+seattle,20261122,betweenness,10,seattle/google_transit:100447,0.027050426079018086,49,
