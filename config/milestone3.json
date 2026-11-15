@@ -1,0 +1,14 @@
+{
+  "cities": ["boston", "chicago", "los_angeles", "nyc", "seattle"],
+  "budget_seconds": 2700,
+  "access_radius_m": 800,
+  "transfer_radius_m": 50,
+  "walking_speed_mps": 1.4,
+  "sensitivity_access_radius_m": 400,
+  "sensitivity_transfer_radius_m": 100,
+  "scenarios": [
+    {"name": "weekday_0800", "date": "20261117", "departure_seconds": 28800},
+    {"name": "weekday_1200", "date": "20261117", "departure_seconds": 43200},
+    {"name": "sunday_0000", "date": "20261122", "departure_seconds": 0}
+  ]
+}
