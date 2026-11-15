@@ -11,6 +11,12 @@ matplotlib
 geopandas
 shapely
 pyproj
-fiona
+# Pyogrio supplies GDAL wheels on Python 3.14; GeoPandas uses it by default.
+pyogrio
+fiona; python_version < "3.14"
 scipy
 scikit-learn
+
+# Milestone 3 routing and verification
+numba
+pytest
