@@ -1,0 +1,229 @@
+\documentclass[11pt, a4paper, oneside]{article}
+
+\usepackage{amsmath, amssymb, bm, graphicx, color, float, geometry}
+\graphicspath{{figures/}}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{indentfirst}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.0ex plus 0.8ex minus 0.2ex}{0.9ex plus 0.2ex}
+\titlespacing*{\subsection}{0pt}{1.5ex plus 0.5ex minus 0.2ex}{0.7ex plus 0.2ex}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\geometry{
+    a4paper,
+    top=0.85in,
+    bottom=0.85in,
+    left=1in,
+    right=1in
+}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+% -------------------- Title Page --------------------
+\begin{center}
+\rule{\textwidth}{1pt}\par
+\vspace{5mm}
+{\large\scshape University of Michigan}\\[\baselineskip]
+{\large\scshape SI 608 Networks}\\
+\rule{\textwidth}{1pt}\par
+\vspace{3.2cm}
+{\large\scshape Project Midpoint Report}\\[\baselineskip]
+{\large\scshape Reachability, Vulnerability, and Neighborhood Differences}\\[3pt]
+{\large\scshape in Five U.S. Transit Networks}\\
+\end{center}
+\vspace{5.5cm}
+
+\begin{tabular}{ll}
+Team Members: & Zhihan Cen (zhihanc), Shiting Feng (fshiting) \\
+              & Xu Zhang (thomasxz), Zixiang Wang (zixiangw) \\
+Date: & November 16, 2026 \\
+\end{tabular}
+
+\pagebreak
+
+% -------------------- Main Report --------------------
+\section{Project Members}
+
+Our team members are Zhihan Cen, Shiting Feng, Xu Zhang, and Zixiang Wang.
+
+\section{Research Questions and Motivation}
+
+Public transit access depends on both network connections and service schedules. Two neighborhoods may have nearby bus stops but very different travel options. A network approach can show how routes connect, where passengers can transfer, and which stops are important to the system.
+
+We study public transit networks in Boston, Chicago, Los Angeles, New York City, and Seattle. We build two graphs. In the \textbf{stop-level graph}, nodes are active transit stops and directed edges connect consecutive stops on scheduled trips. In the \textbf{route-transfer graph}, nodes are routes and undirected edges indicate possible transfers between routes at shared or nearby stops.
+
+Our project has four research questions:
+\begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \item \textbf{RQ1:} How does 45-minute transit reachability change across departure times?
+    \item \textbf{RQ2:} Do failures of central stops cause more access loss than random stop failures?
+    \item \textbf{RQ3:} How does reachability differ by neighborhood income and vehicle ownership?
+    \item \textbf{RQ4:} Do stop failures affect these neighborhood groups differently?
+\end{itemize}
+
+Following proposal feedback, we use Census tracts as origins instead of choosing arbitrary starting stops. Our current destinations are transit stops. They measure network access but do not directly represent jobs or other daily destinations.
+
+\section{Related Work}
+
+\noindent\textbf{Time-dependent accessibility.} Kaza (2015) showed that transit accessibility can change during the day. This supports our use of scheduled trips at different departure times rather than only static shortest paths \cite{kaza2015}.
+
+\medskip
+\noindent\textbf{Network vulnerability.} Rodr\'iguez-N\'u\~nez and Garc\'ia-Palomares (2014) studied how failures in the Madrid Metro affect travel times and network performance. Their work motivates our planned stop-removal experiments \cite{rodriguez2014}.
+
+\medskip
+\noindent\textbf{Transit equity.} Ermagun and Tilahun (2020) examined differences in transit accessibility across population groups in Chicago. Kar et al. (2022) studied how transit service cuts affected vulnerable neighborhoods across 22 U.S. cities \cite{ermagun2020,kar2022}. We extend these ideas by comparing scheduled access across five city networks and planning simulated stop failures.
+
+\section{Datasets}
+
+We use 13 official GTFS Schedule datasets from the MTA, CTA, LA Metro, MBTA, King County Metro, and Sound Transit. These files include stops, routes, trips, stop times, and service calendars. We also use 2020--2024 American Community Survey estimates for median household income and households without vehicles. The 2024 Census tract boundaries provide geographic locations.
+
+Table~\ref{tab:data} summarizes the weekday stop graphs and the Census tracts used in our study. The schedules represent Tuesday, November 17, 2026. We also prepare a Sunday midnight scenario for November 22.
+
+\begin{table}[H]
+\centering
+\caption{Weekday stop-level network statistics and study tracts.}
+\label{tab:data}
+\small
+\begin{tabular}{lrrr}
+\toprule
+City & Stops & Edges & Census tracts \\
+\midrule
+Boston & 7,287 & 8,153 & 207 \\
+Chicago & 10,936 & 11,755 & 783 \\
+Los Angeles & 11,997 & 13,221 & 1,108 \\
+New York City & 15,403 & 24,610 & 2,327 \\
+Seattle & 6,386 & 7,273 & 178 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The datasets cover selected transit agencies rather than every operator in each city. GTFS describes planned service, not actual delays or ridership. The ACS estimates also cover an earlier period than our transit schedules. These limits are important when comparing cities.
+
+\section{Data Collection}
+
+We downloaded the GTFS files from the agencies and obtained ACS data through the Census API. We used Python, pandas, GeoPandas, and NetworkX to clean the data and build the networks. All 13 GTFS files passed checks for required tables, valid IDs, and active services on our study dates.
+
+To combine multiple GTFS files, we added a source prefix to each stop, route, and trip ID. We kept platform stops separate. In the structural graphs, stops from different files can be connected by walking transfers within 50 meters. The schedule-aware router also allows walking transfers between nearby active stops within 50 meters.
+
+For each Census tract, we use a representative point and identify stops within 800 meters. Walking speed is set to 1.4 meters per second. We also handle service calendars and trips that continue after midnight. A sample check of 60 reconstructed timetable connections matched the original GTFS records in all 60 cases.
+
+\section{Analysis Done So Far}
+
+\subsection{Network Structure}
+
+We have calculated degree, betweenness centrality, connected components, clustering, and network efficiency. The stop-level graphs are sparse, with average degrees around 2 to 3. The route-transfer graphs have more connections because many routes share transfer points.
+
+Transfers are especially important in New York City. Before adding nearby cross-file transfers, its largest weakly connected component contained about 29\% of stops. After adding these transfers, it contained almost all stops. This shows why combining transit modes is necessary for our analysis.
+
+\subsection{Time-dependent Reachability}
+
+For RQ1, we calculate the share of study-network stops reachable within 45 minutes from each Census tract. Travel time includes walking to a stop, waiting, riding, and walking transfers. We use all 4,603 tracts and all destination stops without sampling. We compare the scheduled results with a static network that uses typical edge travel times but ignores waiting and timetables.
+
+\begin{table}[H]
+\centering
+\caption{Household-weighted 45-minute reachability. Values are percentages of study-network stops.}
+\label{tab:reachability}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+City & Weekday 8 AM & Noon & Sun. midnight & Static weekday \\
+\midrule
+Boston & 15.82 & 12.44 & 11.91 & 47.10 \\
+Chicago & 23.95 & 20.69 & 10.19 & 48.07 \\
+Los Angeles & 8.18 & 7.41 & 2.74 & 21.28 \\
+New York City & 15.35 & 13.26 & 9.49 & 34.91 \\
+Seattle & 13.01 & 11.75 & 5.41 & 39.22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:reachability} and Figure~\ref{fig:reachability} show two main findings. First, all five cities have lower reachability at noon and Sunday midnight than at weekday 8 AM. Second, the static model gives much higher access estimates than the scheduled model. Chicago has the highest weekday morning value in our study networks, while Los Angeles has the lowest.
+
+\subsection{Neighborhood Differences}
+
+For RQ3, we divide Census tracts into income and no-vehicle household share quintiles within each city. We compare the highest and lowest groups using household-weighted reachability.
+
+\begin{table}[H]
+\centering
+\caption{Weekday 8 AM reachability gap between the highest and lowest quintiles, in percentage points.}
+\label{tab:equity}
+\small
+\begin{tabular}{lrr}
+\toprule
+City & Income gap & No-vehicle share gap \\
+\midrule
+Boston & +0.66 & +15.02 \\
+Chicago & +6.78 & +13.16 \\
+Los Angeles & $-11.35$ & +12.75 \\
+New York City & +4.74 & +14.13 \\
+Seattle & $-9.46$ & +15.95 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:equity} and Figure~\ref{fig:equity} show that areas with a higher share of households without vehicles have higher modeled access in every city. The income pattern is less consistent. Higher-income tracts have greater access in Boston, Chicago, and New York City, but lower access in Los Angeles and Seattle. These results describe neighborhood-level associations and do not show causal effects.
+
+We also checked routing correctness using unit tests and an independent router on selected journeys. All 45 sampled tract-time cases passed those comparisons. A sensitivity test shows that changing the transfer radius from 50 to 100 meters increases weekday morning reachability by about 1.7 to 5.9 percentage points. This suggests that transfer assumptions can affect our results.
+
+\section{Plans for Further Analysis}
+
+Our next step is Milestone 4, which focuses on RQ2 and RQ4. We will rank stops by approximate betweenness centrality and remove the top 1\%, 3\%, and 5\% of stops. For each level, we will also perform 30 random removals. We will compare changes in connected components and 45-minute reachability. We will then measure whether these access losses differ across income and no-vehicle quintiles.
+
+Our counterfactual model will prevent passengers from using closed stops. The router will search for other available stops and connections under the same walking rules. We will report both lost destinations and changes in access. This is a simulation of service disruption rather than observed passenger behavior.
+
+For evaluation, we will compare targeted losses with the random-removal results and repeat key tests using different access and transfer radii. We also plan to check sample routes against external agency timetables. Our main limitations are incomplete agency coverage, the approximate betweenness rankings, and the lack of real closure data. The current destinations are stops rather than employment or service locations, so more meaningful destination types remain a possible extension.
+
+% Figures are placed after the main text so the three-page body is
+% separate from the figures and references, as required by SI 608.
+\clearpage
+\section*{Figures}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/reachability_comparison.pdf}
+\caption{Scheduled and static 45-minute reachability on the weekday service date. Values are household-weighted percentages of stops in each city's study network.}
+\label{fig:reachability}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/equity_gaps.pdf}
+\caption{Weekday 8 AM reachability gaps between the highest and lowest Census tract quintiles. Results are household-weighted and calculated separately within each city.}
+\label{fig:equity}
+\end{figure}
+
+\clearpage
+\begin{thebibliography}{9}
+
+\bibitem{kaza2015}
+Kaza, N. (2015).
+\textit{Time dependent accessibility}.
+Journal of Urban Management, 4(1), 24--39.
+\url{https://doi.org/10.1016/j.jum.2015.06.001}.
+
+\bibitem{rodriguez2014}
+Rodr\'iguez-N\'u\~nez, E., and Garc\'ia-Palomares, J. C. (2014).
+\textit{Measuring the vulnerability of public transport networks}.
+Journal of Transport Geography, 35, 50--63.
+\url{https://doi.org/10.1016/j.jtrangeo.2014.01.008}.
+
+\bibitem{ermagun2020}
+Ermagun, A., and Tilahun, N. (2020).
+\textit{Equity of transit accessibility across Chicago}.
+Transportation Research Part D: Transport and Environment, 86, 102461.
+\url{https://doi.org/10.1016/j.trd.2020.102461}.
+
+\bibitem{kar2022}
+Kar, A., Carrel, A. L., Miller, H. J., and Le, H. T. K. (2022).
+\textit{Public transit cuts during COVID-19 compound social vulnerability in 22 US cities}.
+Transportation Research Part D: Transport and Environment, 110, 103435.
+\url{https://doi.org/10.1016/j.trd.2022.103435}.
+
+\end{thebibliography}
+
+\end{document}
