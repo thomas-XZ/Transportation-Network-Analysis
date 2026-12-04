@@ -17,6 +17,15 @@ CITIES = ("boston", "chicago", "los_angeles", "nyc", "seattle")
 DATES = ("20261117", "20261122")
 REMOVAL_PCTS = (1, 3, 5)
 METRICS = ("largest_wcc_pct", "largest_scc_pct", "tracts_with_stop_pct")
+RANK_BY = ("betweenness", "degree", "pagerank")
+
+
+def rank_score(row, rank_by):
+    if rank_by == "betweenness":
+        return float(row["betweenness"])
+    if rank_by == "pagerank":
+        return float(row["pagerank"])
+    return float(row["in_degree"]) + float(row["out_degree"])
 
 
 def read_rows(path):
@@ -24,7 +33,7 @@ def read_rows(path):
         yield from csv.DictReader(source)
 
 
-def load_inputs(root, scenarios):
+def load_inputs(root, scenarios, rank_by):
     tables = root / "outputs" / "tables"
     data = root / "data" / "processed"
     rankings = defaultdict(dict)
@@ -33,7 +42,7 @@ def load_inputs(root, scenarios):
     for row in read_rows(tables / "stop_centrality_full.csv"):
         key = (row["city"], row["date"])
         if key in scenarios:
-            node, score = row["stop_node"], float(row["betweenness"])
+            node, score = row["stop_node"], rank_score(row, rank_by)
             if node in rankings[key] or not math.isfinite(score):
                 raise ValueError(f"{key}: invalid or duplicate ranking for {node}")
             rankings[key][node] = score
@@ -90,9 +99,11 @@ def run_scenario(root, city, date, rankings, coverage, tract_stops, baseline_row
         if baseline[column] != int(baseline_row[column]):
             raise ValueError(f"{city} {date}: {column} differs from Milestone 2")
 
-    context = {"city": city, "date": date, "original_stops": len(nodes), "total_tracts": len(tracts)}
+    context = {"city": city, "date": date, "rank_by": args.rank_by,
+               "original_stops": len(nodes), "total_tracts": len(tracts)}
     trials = [dict(context, removal_pct=0, removed_stops=0, scenario="baseline", trial=0, **baseline)]
-    selections = [dict(city=city, date=date, removal_pct=0, scenario="baseline", trial=0, blocked_stop_ids=[])]
+    selections = [dict(city=city, date=date, rank_by=args.rank_by, removal_pct=0, scenario="baseline",
+                       trial=0, blocked_stop_ids=[])]
     summary = []
     ranked_nodes = sorted(nodes, key=lambda node: (-rankings[node], node))
     candidates = sorted(nodes)
@@ -104,8 +115,8 @@ def run_scenario(root, city, date, rankings, coverage, tract_stops, baseline_row
         targeted = measure(graph, nodes, tracts, blocked)
         trials.append(dict(group, scenario="targeted", trial=0, **targeted))
         if args.scenario_file:
-            selections.append(dict(city=city, date=date, removal_pct=pct, scenario="targeted", trial=0,
-                                   blocked_stop_ids=sorted(blocked)))
+            selections.append(dict(city=city, date=date, rank_by=args.rank_by, removal_pct=pct,
+                                   scenario="targeted", trial=0, blocked_stop_ids=sorted(blocked)))
         random_results = []
         for trial in range(1, args.trials + 1):
             blocked = set(rng.sample(candidates, count))
@@ -113,8 +124,8 @@ def run_scenario(root, city, date, rankings, coverage, tract_stops, baseline_row
             random_results.append(result)
             trials.append(dict(group, scenario="random", trial=trial, **result))
             if args.scenario_file:
-                selections.append(dict(city=city, date=date, removal_pct=pct, scenario="random", trial=trial,
-                                       blocked_stop_ids=sorted(blocked)))
+                selections.append(dict(city=city, date=date, rank_by=args.rank_by, removal_pct=pct,
+                                       scenario="random", trial=trial, blocked_stop_ids=sorted(blocked)))
 
         for metric in METRICS:
             random_losses = [baseline[metric] - result[metric] for result in random_results]
@@ -150,6 +161,7 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--output-dir", type=Path, help="defaults to outputs/vulnerability under the repository root")
     parser.add_argument("--scenario-file", type=Path, help="optional .jsonl.gz of stop IDs removed in each trial")
+    parser.add_argument("--rank-by", choices=RANK_BY, default="betweenness")
     args = parser.parse_args()
     if args.trials < 1:
         parser.error("--trials must be at least 1")
@@ -159,7 +171,7 @@ def main():
     cities = (args.city,) if args.city else CITIES
     dates = (args.date,) if args.date else DATES
     scenarios = [(city, date) for city in cities for date in dates]
-    rankings, coverage, tract_stops, baselines = load_inputs(args.root, scenarios)
+    rankings, coverage, tract_stops, baselines = load_inputs(args.root, scenarios, args.rank_by)
     all_trials, all_summary, all_selections = [], [], []
     for city, date in scenarios:
         print(f"Running {city} {date} ({args.trials} random trials per removal level)...", flush=True)
