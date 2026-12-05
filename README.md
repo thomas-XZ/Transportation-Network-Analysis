@@ -346,6 +346,8 @@ For detailed validation results and handoff guidance, see:
 
 The planned vulnerability experiments compare targeted removal of the top **1%, 3%, and 5%** of stops against random removal baselines, using **30 random trials per removal level**.
 
+To fill the remaining RQ2 scheduled comparison (degree and PageRank, weekday 08:00, 3% only), see [report/milestone4/README.md](report/milestone4/README.md#alternative-centrality-weekday-0800-3-scheduled-removals) and run `python scripts/run_feedback_scheduled.py` after extracting `schedules.zip`. This run is CPU-only.
+
 ## 6. Additional Notes
 
 - This branch contains the completed Milestones 1 and 2 materials and supporting outputs.

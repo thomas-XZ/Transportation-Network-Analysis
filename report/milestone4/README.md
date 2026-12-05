@@ -38,3 +38,51 @@ One run writes `scheduled_trials.csv`, `scheduled_summary.csv`, `equity_quintile
 - **Scheduled network.** Reuse the Milestone 3 timetable, source files, initial walking and transfer rules, departure times, destination universe, and temporal routing kernel. Reconstruct and compare the undisrupted reachable-stop count for every tract against Milestone 3 before proceeding. A removed stop is unavailable for boarding, alighting, walking or traversal. Additional Saturday-night stops outside the Sunday ranking remain outside the removal pool. Keep closed destinations in the denominator and count them as unreachable.
 - **Neighborhood comparison.** Use fixed city- and departure-specific tract quintiles defined from the saved ACS attributes, with GEOID as the tie break. Report household-weighted absolute losses in percentage points and relative losses as a percentage of the group's baseline reachability. Relative loss is undefined when baseline access is zero. The gap is the loss in quintile 5 minus loss in quintile 1. A positive income gap indicates larger losses for higher-income tracts. A positive no-vehicle gap indicates larger losses where a higher share of households have no vehicle.
 - **Random baseline.** The reported percentiles summarize the distribution of simulated random-removal losses. Chart panels show the 3% comparison when that level is available.
+
+## Alternative centrality: weekday 08:00, 3% scheduled removals
+
+Structural degree and PageRank removals are already in `outputs/feedback/structural_{degree,pagerank}/`. Betweenness scheduled 45-minute results are already in `outputs/milestone4/`. What is still missing is the **same 45-minute experiment** for degree and PageRank.
+
+The runner is CPU-only. The Numba earliest-arrival search does not use a GPU. On an Apple M3 Pro this took an estimated 20–40 minutes; budget 30–90 minutes on another laptop.
+
+### What it runs
+
+| Setting | Value |
+|---|---|
+| Departure | weekday 08:00 only (`20261117`) |
+| Removal level | 3% |
+| Rankings | degree, then PageRank |
+| Trials | 1 targeted + 30 random per ranking |
+| Walking rules | Milestone 3 baseline (800 m access, 50 m transfers) |
+| Cities | Boston, Chicago, Los Angeles, NYC, Seattle; all city tracts |
+
+Do not add extra departure times or 1%/5% levels unless the report question changes. Those would multiply runtime by about 9.
+
+### Commands
+
+From the repository root, after creating the virtual environment in [Environment and structural results](#environment-and-structural-results):
+
+```bash
+# macOS / Linux
+source .venv/bin/activate
+python scripts/prepare_milestone3.py --schedules-zip /path/to/schedules.zip
+python scripts/run_feedback_scheduled.py
+```
+
+```powershell
+# Windows PowerShell
+$scheduleZip = Join-Path $env:USERPROFILE 'Downloads\schedules.zip'
+& .\.venv\Scripts\python.exe .\scripts\prepare_milestone3.py --schedules-zip $scheduleZip
+& .\.venv\Scripts\python.exe .\scripts\run_feedback_scheduled.py
+```
+
+`schedules.zip` is the same Drive archive used for Milestones 3 and 4. The extracted CSVs stay gitignored. If `outputs/feedback/structural_{degree,pagerank}/scenarios.jsonl.gz` are missing, the runner regenerates them with `scripts/04_stop_removal.py` before routing.
+
+### Outputs to commit after a successful run
+
+- `outputs/feedback/scheduled_degree/` (`scheduled_summary.csv`, `scheduled_trials.csv`, equity tables, figures)
+- `outputs/feedback/scheduled_pagerank/` (same files)
+- `outputs/feedback/scheduled_alt_centrality_3pct.csv`
+- `outputs/feedback/scheduled_alt_centrality_3pct.png`
+
+Do not commit `data/processed/schedules/` or `schedules.zip`. The comparison figure overlays the new degree/PageRank losses on the existing betweenness results in `outputs/milestone4/scheduled_summary.csv`.
